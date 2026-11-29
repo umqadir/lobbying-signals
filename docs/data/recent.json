@@ -1,6 +1,47 @@
 {
-  "generated_at": "2026-11-28T17:58:51.864728+00:00",
+  "generated_at": "2026-11-29T16:22:03.618561+00:00",
   "filings": [
+    {
+      "id": 590652,
+      "uuid": "64675ee2-3e7d-4cc1-99f2-adaaf55d590f",
+      "date": "2026-11-29T02:58:38-05:00",
+      "client": "SOUTHERN INSTITUTE OF POLICY RESEARCH",
+      "registrant": "SOUTHERN INSTITUTE OF POLICY RESEARCH",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
+    },
+    {
+      "id": 590651,
+      "uuid": "a1e24090-7a78-44a2-85dd-1b309117df67",
+      "date": "2026-11-28T14:04:19-05:00",
+      "client": "FIRST SOLAR, INC.",
+      "registrant": "CAPITOL67 STRATEGIES",
+      "income": 40000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Energy and Environment",
+      "domains": [
+        "Energy and Environment",
+        "Finance and Tax",
+        "Industry and Business"
+      ],
+      "topics": [
+        "General: Energy Nuclear",
+        "General: Taxation",
+        "General: Manufacturing"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
     {
       "id": 585815,
       "uuid": "b4914a94-a949-439f-8441-98a405914d46",
@@ -6702,62 +6743,6 @@
         "Department of Commerce",
         "Department of Energy",
         "Department of the Interior"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 580664,
-      "uuid": "d83f9493-e089-4abb-acbd-e43ce2559d6e",
-      "date": "2026-11-17T12:34:13-05:00",
-      "client": "MOANA MINERALS INC.",
-      "registrant": "CAPCVENTURES LLC",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Trade"
-      ],
-      "topics": [
-        "General: Energy Nuclear",
-        "General: Foreign Relations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "OSTP",
-        "Department of Defense",
-        "Department of Commerce",
-        "Department of Energy"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 580663,
-      "uuid": "0d1f4930-2ebb-45cd-a99a-b0b0ae984658",
-      "date": "2026-11-17T12:34:08-05:00",
-      "client": "WINEAMERICA",
-      "registrant": "WINEAMERICA",
-      "income": 20000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Industry and Business",
-      "domains": [
-        "Industry and Business",
-        "Agriculture and Food",
-        "Healthcare"
-      ],
-      "topics": [
-        "General: Alcohol Drug Abuse",
-        "General: Food Industry",
-        "General: Health Issues",
-        "General: Budget Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "USDA"
       ],
       "legislation": []
     }
