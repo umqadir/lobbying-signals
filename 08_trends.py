@@ -189,9 +189,10 @@ LEGISLATION_DROP_PATTERNS = [
 # Congress-scoped bill numbers and public-law numbers that are the same law as
 # a named act above. Kept deliberately to landmark, unambiguous laws; recurring
 # titles (appropriations, NDAA) stay as scoped numbers since their bare names
-# are year-ambiguous. NOTE: H.R. 5376 (117th) is intentionally absent — it was
-# the vehicle for BOTH Build Back Better and the Inflation Reduction Act, so the
-# bare number is genuinely ambiguous; only the enacted P.L. 117-169 maps to IRA.
+# are year-ambiguous; trends group them by vehicle instead (_load_vehicles).
+# NOTE: H.R. 5376 (117th) is intentionally absent — it was the vehicle for
+# BOTH Build Back Better and the Inflation Reduction Act, so the bare number is
+# genuinely ambiguous; only the enacted P.L. 117-169 maps to IRA.
 LEGISLATION_ALIASES = {
     # One Big Beautiful Bill Act (119th)
     'H.R. 1 (119th Congress)': 'One Big Beautiful Bill Act',
@@ -239,6 +240,59 @@ def _ordinal(n: int) -> str:
     else:
         suffix = {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')
     return f"{n}{suffix}"
+
+
+# Recurring annual legislation (the NDAA, intelligence authorization, the
+# twelve regular appropriations bills, continuing resolutions, omnibus
+# packages) gets new House and Senate numbers every fiscal year, so a
+# year-over-year comparison by bill identity reads each renumbering as one
+# bill collapsing and another surging. Trends, alerts and their series
+# therefore count these as one vehicle per kind: rules/legislation_vehicles.json
+# lists each fiscal year's bill numbers and the name forms filers use.
+# Unlisted identities are unchanged.
+VEHICLES_PATH = Path(__file__).resolve().parent / "rules" / "legislation_vehicles.json"
+# Around each listed name: chamber / fiscal-year prefixes ("Senate FY2027
+# National Defense Authorization Act") and a year suffix ("..., 2026",
+# "... of 2026", "... for Fiscal Year 2027").
+_VEHICLE_PREFIX = r"(?:(?:House|Senate|FY\d{4}|Fiscal Year \d{4})\s+)*"
+_VEHICLE_SUFFIX = (r"(?:,?\s+(?:of\s+)?(?:FY\s*)?(?:19|20)\d\d"
+                   r"|\s+for\s+Fiscal\s+Years?\s+(?:19|20)\d\d(?:(?:,\s*|,?\s+and\s+)(?:19|20)\d\d)*)?")
+
+
+@lru_cache(maxsize=None)
+def _load_vehicles(path: Path = VEHICLES_PATH) -> tuple[dict, tuple]:
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    vehicles = data["vehicles"]
+    bills = {}
+    for bill, congress, _fiscal_year, vehicle, *_note in data["bills"]:
+        identity = f"{bill} ({_ordinal(congress)} Congress)"
+        bills[LEGISLATION_ALIASES.get(identity, identity)] = vehicles[vehicle]["label"]
+    names = tuple((re.compile(f"{_VEHICLE_PREFIX}(?:{pattern}){_VEHICLE_SUFFIX}", re.I), v["label"])
+                  for v in vehicles.values() for pattern in v.get("names", []))
+    return bills, names
+
+
+@lru_cache(maxsize=None)
+def legislation_vehicle(identity: str, path: Path = VEHICLES_PATH) -> str:
+    """The recurring vehicle a normalized identity belongs to, else itself."""
+    bills, names = _load_vehicles(path)
+    if identity in bills:
+        return bills[identity]
+    for pattern, label in names:
+        if pattern.fullmatch(identity):
+            return label
+    return identity
+
+
+def group_vehicles(identities, path: Path = VEHICLES_PATH) -> list[str]:
+    """One activity's identities with recurring bills folded into their
+    vehicle, each counted once."""
+    out = []
+    for identity in identities:
+        vehicle = legislation_vehicle(identity, path) if identity else identity
+        if vehicle and vehicle not in out:
+            out.append(vehicle)
+    return out
 
 
 def _congress_for_year(year: int) -> int:
@@ -985,8 +1039,8 @@ def get_extraction_counts(year: int, quarter: int, through: str = None) -> dict:
             add_example(entity_examples, entity, filing_id, filing_date, client, registrant, filing_uuid)
 
         seen_leg = set()
-        for leg in normalize_legislation_tags(json.loads(row['legislation'] or '[]'),
-                                              row.get('filing_year'), filing_date):
+        for leg in group_vehicles(normalize_legislation_tags(
+                json.loads(row['legislation'] or '[]'), row.get('filing_year'), filing_date)):
             if not leg or leg in seen_leg:
                 # Aliases of one law (number, name, P.L.) collapse to a single
                 # canonical tag; count it once per activity.
@@ -1750,9 +1804,9 @@ def get_time_series(quarters_back: int = 20, topics_to_track: set[str] | None = 
             if entity:
                 entity_by_quarter[q_index][entity] += 1
         seen_leg = set()
-        for leg in normalize_legislation_tags(json.loads(row.get('legislation') or '[]'),
-                                              row.get('filing_year'), row.get('filing_date'),
-                                              unresolved=unresolved_bills):
+        for leg in group_vehicles(normalize_legislation_tags(
+                json.loads(row.get('legislation') or '[]'), row.get('filing_year'),
+                row.get('filing_date'), unresolved=unresolved_bills)):
             if leg and leg not in seen_leg:
                 seen_leg.add(leg)
                 legislation_by_quarter[q_index][leg] += 1

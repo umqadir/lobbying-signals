@@ -45,6 +45,8 @@ PUBLIC_LAW = re.compile(r'^P\.L\. \d+-\d+$')
 
 def looks_like_specific_law(identity: str) -> bool:
     """A bare bill/public-law number, or a titled act/law we haven't canonicalized."""
+    if trends.legislation_vehicle(identity) != identity:
+        return False  # grouped as recurring legislation (rules/legislation_vehicles.json)
     if BARE_NUMBER.match(identity) or PUBLIC_LAW.match(identity):
         return True
     low = identity.lower()

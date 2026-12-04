@@ -33,6 +33,7 @@ The Senate Office of Public Records cannot vouch for this data or analyses deriv
 | `quarter` frame | Latest complete report quarter vs same quarter a year earlier; complete = ~40 days after quarter end |
 | `qtd` frame | Current partial quarter through data-through date vs same quarter a year earlier, filings posted by the same point in the cycle |
 | Bare bill number | Report-year Congress if introduced by posted date, else preceding Congress; explicit year/Congress and named acts take priority |
+| Recurring vehicle | NDAA, intelligence authorization, the twelve regular appropriations bills, continuing resolutions, omnibus/minibus packages: each fiscal year's House and Senate numbers and names count as one series in trends, alerts and charts (`rules/legislation_vehicles.json`) |
 | Topic L0 / L1 / L2 | LDA `issue_code` / coarse topic from `issue_code` / rule-derived topic (`strict`, `relaxed`, `fallback`) from `rules/topic_rules.json` |
 
 ## Pipeline

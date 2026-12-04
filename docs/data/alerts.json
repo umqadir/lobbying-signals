@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:42:22.758346+00:00",
+  "generated_at": "2026-12-04T21:25:32.092954+00:00",
   "alerts": [
     {
       "type": "signal",
@@ -18,60 +18,6 @@
       ],
       "total_income": 271533732.28999996,
       "headline": "One Big Beautiful Bill Act share down 5.69 pp vs Q3 2025 (1782 mentions)"
-    },
-    {
-      "type": "signal",
-      "category": "legislation",
-      "name": "H.R. 4016 (119th Congress) \u2014 Department of Defense Appropriations Act, 2026",
-      "current_count": 60,
-      "baseline_count": 872,
-      "share_delta_pp": -1.828,
-      "signal_confidence": "high",
-      "top_clients": [
-        "Palantir Technologies Inc.",
-        "Northrop Grumman Corporation",
-        "Amazon.com Services LLC",
-        "Food Solutions Action",
-        "Bloom Energy"
-      ],
-      "total_income": 14864056.0,
-      "headline": "H.R. 4016 (119th Congress) share down 1.83 pp vs Q3 2025 (60 mentions)"
-    },
-    {
-      "type": "signal",
-      "category": "legislation",
-      "name": "S. 2296 (119th Congress) \u2014 National Defense Authorization Act for Fiscal Year 2026",
-      "current_count": 95,
-      "baseline_count": 894,
-      "share_delta_pp": -1.8,
-      "signal_confidence": "high",
-      "top_clients": [
-        "Altria Client Services LLC",
-        "Pharmaceutical Research and Manufacturers of America",
-        "NCTA - The Internet & Television Association",
-        "Am General, LLC",
-        "Chamber of Commerce of the U.S.A."
-      ],
-      "total_income": 50125828.0,
-      "headline": "S. 2296 (119th Congress) share down 1.80 pp vs Q3 2025 (95 mentions)"
-    },
-    {
-      "type": "signal",
-      "category": "legislation",
-      "name": "H.R. 3838 (119th Congress) \u2014 Streamlining Procurement for Effective Execution and Delivery and National Defense Authorization Act for Fiscal Year 2026",
-      "current_count": 60,
-      "baseline_count": 809,
-      "share_delta_pp": -1.686,
-      "signal_confidence": "high",
-      "top_clients": [
-        "Altria Client Services LLC",
-        "Military Officers Association of America",
-        "Ge Healthcare Technologies Inc.",
-        "Hewlett Packard Enterprise Company & Affiliates",
-        "Google Client Services LLC"
-      ],
-      "total_income": 17908988.0,
-      "headline": "H.R. 3838 (119th Congress) share down 1.69 pp vs Q3 2025 (60 mentions)"
     },
     {
       "type": "signal",
@@ -183,24 +129,6 @@
     },
     {
       "type": "signal",
-      "category": "legislation",
-      "name": "H.R. 4552 (119th Congress) \u2014 Transportation, Housing and Urban Development, and Related Agencies Appropriations Act, 2026",
-      "current_count": 78,
-      "baseline_count": 373,
-      "share_delta_pp": -0.667,
-      "signal_confidence": "high",
-      "top_clients": [
-        "American Public Transportation Association",
-        "Aircraft Owners & Pilots Association",
-        "American Association of Airport Executives",
-        "Alaska Airlines Inc",
-        "Central Puget Sound Regional Transit"
-      ],
-      "total_income": 6724537.0,
-      "headline": "H.R. 4552 (119th Congress) share down 0.67 pp vs Q3 2025 (78 mentions)"
-    },
-    {
-      "type": "signal",
       "category": "topic",
       "name": "Defense Authorization",
       "current_count": 2123,
@@ -216,6 +144,24 @@
       ],
       "total_income": 290515251.29,
       "headline": "'Defense Authorization' share up 0.66 pp vs Q3 2025 (2123 mentions)"
+    },
+    {
+      "type": "signal",
+      "category": "legislation",
+      "name": "Omnibus and minibus appropriations (annual)",
+      "current_count": 460,
+      "baseline_count": 164,
+      "share_delta_pp": 0.643,
+      "signal_confidence": "high",
+      "top_clients": [
+        "Pharmaceutical Care Management Association",
+        "Altria Client Services LLC",
+        "Pharmaceutical Research and Manufacturers of America",
+        "Elevance Health, Inc.",
+        "Am General Corporation"
+      ],
+      "total_income": 93418296.0,
+      "headline": "Omnibus and minibus appropriations (annual) share up 0.64 pp vs Q3 2025 (460 mentions)"
     },
     {
       "type": "signal",
@@ -252,6 +198,24 @@
       ],
       "total_income": 161449781.0,
       "headline": "Department of the Interior attention up 0.53 pp vs Q3 2025 (1428 mentions)"
+    },
+    {
+      "type": "signal",
+      "category": "legislation",
+      "name": "National Defense Authorization Act (annual)",
+      "current_count": 1894,
+      "baseline_count": 1617,
+      "share_delta_pp": 0.529,
+      "signal_confidence": "high",
+      "top_clients": [
+        "Chamber of Commerce of the U.S.A.",
+        "Altria Client Services LLC",
+        "Pharmaceutical Research and Manufacturers of America",
+        "Lockheed Martin Corporation",
+        "RTX Corporation and Affiliates"
+      ],
+      "total_income": 275569954.28999996,
+      "headline": "National Defense Authorization Act (annual) share up 0.53 pp vs Q3 2025 (1894 mentions)"
     },
     {
       "type": "signal",
@@ -360,6 +324,42 @@
       ],
       "total_income": 82035110.0,
       "headline": "'Infrastructure and Broadband' share down 0.39 pp vs Q3 2025 (503 mentions)"
+    },
+    {
+      "type": "signal",
+      "category": "entity",
+      "name": "HHS",
+      "current_count": 2789,
+      "baseline_count": 2560,
+      "share_delta_pp": 0.378,
+      "signal_confidence": "high",
+      "top_clients": [
+        "Chamber of Commerce of the U.S.A.",
+        "Pharmaceutical Care Management Association",
+        "Pharmaceutical Research and Manufacturers of America",
+        "American Medical Association",
+        "National Association of Realtors"
+      ],
+      "total_income": 283040618.0,
+      "headline": "HHS attention up 0.38 pp vs Q3 2025 (2789 mentions)"
+    },
+    {
+      "type": "signal",
+      "category": "legislation",
+      "name": "H.R. 8870 (119th Congress) \u2014 BUILD America 250 Act",
+      "current_count": 449,
+      "baseline_count": 0,
+      "share_delta_pp": 0.987,
+      "signal_confidence": "medium",
+      "top_clients": [
+        "Waymo LLC",
+        "Chamber of Commerce of the U.S.A.",
+        "Emergent Biosolutions Inc",
+        "Qualcomm Incorporated",
+        "National Automobile Dealers Association"
+      ],
+      "total_income": 93591142.0,
+      "headline": "H.R. 8870 (119th Congress) share up 0.99 pp vs Q3 2025 (449 mentions)"
     }
   ]
 }
