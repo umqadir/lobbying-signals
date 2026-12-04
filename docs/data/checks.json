@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:16:06.560711+00:00",
+  "generated_at": "2026-12-04T11:11:17.881298+00:00",
   "frame": "quarter",
   "frame_label": "Q3 2026",
   "status": "needs_attention",
@@ -9,25 +9,25 @@
     "low": 1
   },
   "audit_last": {
-    "ts": "2026-11-03T18:22:14.146027",
-    "sampled": 17043,
+    "ts": "2026-12-04T11:10:18.471899",
+    "sampled": 20000,
     "missing": 0,
     "income_mismatch": 0,
     "activity_mismatch": 0,
-    "errors": 1
+    "errors": 0
   },
   "metrics": {
-    "mentions_current_quarter": 45488,
-    "mentions_baseline_quarter": 44498,
+    "mentions_current_quarter": 45499,
+    "mentions_baseline_quarter": 44504,
     "mentions_vs_yoy_pct": 2.2,
-    "filings_current_90d": 26232,
-    "filings_prev_90d": 26034,
-    "filings_yoy_90d": 24864,
-    "filings_vs_prev_pct": 0.8,
-    "filings_vs_yoy_pct": 5.5,
-    "due_vs_non_due_ratio_4y": 20.22,
-    "due_month_avg_filings": 11905.6,
-    "non_due_month_avg_filings": 588.9,
+    "filings_current_90d": 26254,
+    "filings_prev_90d": 26027,
+    "filings_yoy_90d": 24841,
+    "filings_vs_prev_pct": 0.9,
+    "filings_vs_yoy_pct": 5.7,
+    "due_vs_non_due_ratio_4y": 20.19,
+    "due_month_avg_filings": 11904.6,
+    "non_due_month_avg_filings": 589.6,
     "quarter_due_month_share_pct": 91.0,
     "coverage_recent_90d_pct": 96.2,
     "coverage_all_time_pct": 95.7,
@@ -44,7 +44,7 @@
     {
       "severity": "high",
       "title": "Strong seasonal pattern",
-      "detail": "Due-cycle months average 20.22x filing volume vs other months."
+      "detail": "Due-cycle months average 20.19x filing volume vs other months."
     },
     {
       "severity": "medium",
