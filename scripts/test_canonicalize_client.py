@@ -278,6 +278,21 @@ KEY_CASES = [
     # Letters "OBO" inside a word never split
     ("ROBOTICS INDUSTRIES ASSOCIATION", "ROBOTICS INDUSTRIES ASSOCIATION"),
     ("GLOBO MEDIA OBOE WORKS", "GLOBO MEDIA OBOE WORKS"),
+
+    # ── Former-name aliases added by the 2026-12 identity review ──
+    # Renames/rebrands of one continuing org: an OLD-name filing folds forward
+    ("OHIO MUNICIPAL ELECTRIC ASSOCIATION", "AMERICAN MUNICIPAL POWER"),
+    ("NATIONAL MENTOR HOLDINGS, INC.", "SEVITA"),
+    ("THE NASDAQ OMX GROUP, INC.", "NASDAQ"),
+
+    # Duplicate keys merged: one org fragmented by a short-form brand /
+    # holding / services / principal operating-vehicle variant
+    ("TRUIST", "TRUIST FINANCIAL"),
+    ("CARRIER CORPORATION", "CARRIER GLOBAL"),
+    ("PHILIPS NORTH AMERICA, LLC", "PHILIPS HOLDING"),
+    ("CARLYLE INVESTMENT MANAGEMENT, L.L.C.", "CARLYLE"),
+    ("BLACKSTONE ADMINISTRATIVE SERVICES PARTNERSHIP L.P.", "BLACKSTONE"),
+    ("BLACKSTONE ADMINISTRATIVE SERVICES PARTNERSHIPS L.P.", "BLACKSTONE"),
 ]
 
 # Distinct organizations that must keep distinct keys (guards against the

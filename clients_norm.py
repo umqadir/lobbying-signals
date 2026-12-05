@@ -261,6 +261,32 @@ _FORMER_NAME_ALIASES = {
     # Company)" — one continuing US filer; "JBS USA" folds to bare "JBS" via
     # the geographic-tail strip, so the legal-name key points there.
     'JBS USA FOOD': 'JBS',
+
+    # ── Monthly identity review, 2026-12 ──
+    # Renames/rebrands of ONE continuing organization, plus same-company
+    # short-form / operating-/holding-/services-vehicle variants. Verified
+    # against the raw FKA/FORMERLY evidence and corporate/press records.
+    # Acquisitions, spin-offs where both sides lobbied pre-deal, parent-vs-
+    # distinct-subsidiary pairs, and shared-leading-word collisions were
+    # deliberately left split (see the PR).
+
+    # Trade associations / nonprofits that renamed (former name -> current)
+    'OHIO MUNICIPAL ELECTRIC ASSOCIATION': 'AMERICAN MUNICIPAL POWER',  # OMEA -> AMP-Ohio -> American Municipal Power, Inc. (2009)
+    'NATIONAL MENTOR': 'SEVITA',                 # The MENTOR Network / National Mentor Holdings rebranded as Sevita, 2021
+    'NASDAQ OMX': 'NASDAQ',                       # The NASDAQ OMX Group, Inc. renamed Nasdaq, Inc., 2015
+
+    # Same company: short brand / holding / services / principal operating
+    # vehicle folded into the canonical key that holds the bulk of the spend
+    # (cf. MICRON -> MICRON TECHNOLOGY, INVESCO -> INVESCO HOLDING, EXELON
+    # BUSINESS -> EXELON above).
+    'TRUIST': 'TRUIST FINANCIAL',                # short brand of Truist Financial Corporation
+    'CARRIER': 'CARRIER GLOBAL',                 # Carrier Corporation, the HVAC operating sub of Carrier Global Corp
+    'PHILIPS': 'PHILIPS HOLDING',                # Philips brand filings == Philips Holding USA, the US parent entity
+    'CARLYLE INVESTMENT MANAGEMENT': 'CARLYLE',  # Carlyle Investment Management LLC, The Carlyle Group's principal adviser entity
+    # Blackstone's in-house administrative/employment shell (both spellings
+    # seen); cf. DUKE ENERGY BUSINESS SERVICES -> DUKE ENERGY.
+    'BLACKSTONE ADMINISTRATIVE SERVICES PARTNERSHIP': 'BLACKSTONE',
+    'BLACKSTONE ADMINISTRATIVE SERVICES PARTNERSHIPS': 'BLACKSTONE',
 }
 
 # Any other trailing parenthetical is stripped when it clearly carries no
