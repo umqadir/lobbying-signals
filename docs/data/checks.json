@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:22:42.932289+00:00",
+  "generated_at": "2026-12-05T18:37:38.003515+00:00",
   "frame": "quarter",
   "frame_label": "Q3 2026",
   "status": "needs_attention",
@@ -17,17 +17,17 @@
     "errors": 0
   },
   "metrics": {
-    "mentions_current_quarter": 45499,
+    "mentions_current_quarter": 45503,
     "mentions_baseline_quarter": 44504,
     "mentions_vs_yoy_pct": 2.2,
-    "filings_current_90d": 26253,
-    "filings_prev_90d": 26027,
-    "filings_yoy_90d": 24841,
-    "filings_vs_prev_pct": 0.9,
+    "filings_current_90d": 26274,
+    "filings_prev_90d": 26025,
+    "filings_yoy_90d": 24848,
+    "filings_vs_prev_pct": 1.0,
     "filings_vs_yoy_pct": 5.7,
-    "due_vs_non_due_ratio_4y": 20.19,
-    "due_month_avg_filings": 11904.6,
-    "non_due_month_avg_filings": 589.7,
+    "due_vs_non_due_ratio_4y": 20.17,
+    "due_month_avg_filings": 11904.4,
+    "non_due_month_avg_filings": 590.1,
     "quarter_due_month_share_pct": 91.0,
     "coverage_recent_90d_pct": 96.2,
     "coverage_all_time_pct": 95.7,
@@ -36,7 +36,7 @@
     "top_topic_share_pct": 16.65,
     "top5_topic_share_pct": 32.06,
     "secular_change_pct": 45.4,
-    "secular_cagr_pct": 7.77,
+    "secular_cagr_pct": 7.78,
     "secular_start_year": 2020,
     "secular_end_year": 2025
   },
@@ -44,7 +44,7 @@
     {
       "severity": "high",
       "title": "Strong seasonal pattern",
-      "detail": "Due-cycle months average 20.19x filing volume vs other months."
+      "detail": "Due-cycle months average 20.17x filing volume vs other months."
     },
     {
       "severity": "medium",
