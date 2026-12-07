@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:33:14.122609+00:00",
+  "generated_at": "2026-12-07T23:35:24.531022+00:00",
   "alerts": [
     {
       "type": "signal",
@@ -79,7 +79,7 @@
       "name": "Executive Office of the President",
       "current_count": 2130,
       "baseline_count": 1714,
-      "share_delta_pp": 0.83,
+      "share_delta_pp": 0.829,
       "signal_confidence": "high",
       "top_clients": [
         "Pharmaceutical Research and Manufacturers of America",
@@ -131,9 +131,9 @@
       "type": "signal",
       "category": "topic",
       "name": "Defense Authorization",
-      "current_count": 2123,
+      "current_count": 2124,
       "baseline_count": 1783,
-      "share_delta_pp": 0.659,
+      "share_delta_pp": 0.661,
       "signal_confidence": "high",
       "top_clients": [
         "Chamber of Commerce of the U.S.A.",
@@ -143,7 +143,7 @@
         "NCTA - The Internet & Television Association"
       ],
       "total_income": 290515251.29,
-      "headline": "'Defense Authorization' share up 0.66 pp vs Q3 2025 (2123 mentions)"
+      "headline": "'Defense Authorization' share up 0.66 pp vs Q3 2025 (2124 mentions)"
     },
     {
       "type": "signal",
@@ -167,9 +167,9 @@
       "type": "signal",
       "category": "entity",
       "name": "Department of Defense",
-      "current_count": 3361,
+      "current_count": 3362,
       "baseline_count": 3025,
-      "share_delta_pp": 0.589,
+      "share_delta_pp": 0.591,
       "signal_confidence": "high",
       "top_clients": [
         "Chamber of Commerce of the U.S.A.",
@@ -179,7 +179,7 @@
         "General Atomics"
       ],
       "total_income": 274015183.88,
-      "headline": "Department of Defense attention up 0.59 pp vs Q3 2025 (3361 mentions)"
+      "headline": "Department of Defense attention up 0.59 pp vs Q3 2025 (3362 mentions)"
     },
     {
       "type": "signal",
@@ -291,24 +291,6 @@
     },
     {
       "type": "signal",
-      "category": "entity",
-      "name": "USTR",
-      "current_count": 1460,
-      "baseline_count": 1255,
-      "share_delta_pp": 0.389,
-      "signal_confidence": "high",
-      "top_clients": [
-        "Pfizer Inc.",
-        "Meta Platforms, Inc. and Various Subsidiaries",
-        "Mastercard Worldwide",
-        "Alliance for Automotive Innovation",
-        "Gilead Sciences Inc"
-      ],
-      "total_income": 260432759.0,
-      "headline": "USTR attention up 0.39 pp vs Q3 2025 (1460 mentions)"
-    },
-    {
-      "type": "signal",
       "category": "topic",
       "name": "Infrastructure and Broadband",
       "current_count": 503,
@@ -328,10 +310,28 @@
     {
       "type": "signal",
       "category": "entity",
+      "name": "USTR",
+      "current_count": 1460,
+      "baseline_count": 1255,
+      "share_delta_pp": 0.388,
+      "signal_confidence": "high",
+      "top_clients": [
+        "Pfizer Inc.",
+        "Meta Platforms, Inc. and Various Subsidiaries",
+        "Mastercard Worldwide",
+        "Alliance for Automotive Innovation",
+        "Gilead Sciences Inc"
+      ],
+      "total_income": 260432759.0,
+      "headline": "USTR attention up 0.39 pp vs Q3 2025 (1460 mentions)"
+    },
+    {
+      "type": "signal",
+      "category": "entity",
       "name": "HHS",
       "current_count": 2792,
       "baseline_count": 2560,
-      "share_delta_pp": 0.384,
+      "share_delta_pp": 0.383,
       "signal_confidence": "high",
       "top_clients": [
         "Chamber of Commerce of the U.S.A.",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:31:12.803176+00:00",
+  "generated_at": "2026-12-07T23:33:45.236534+00:00",
   "frame": "quarter",
   "frame_label": "Q3 2026",
   "status": "needs_attention",
@@ -17,15 +17,15 @@
     "errors": 0
   },
   "metrics": {
-    "mentions_current_quarter": 45503,
+    "mentions_current_quarter": 45505,
     "mentions_baseline_quarter": 44504,
     "mentions_vs_yoy_pct": 2.2,
-    "filings_current_90d": 26272,
-    "filings_prev_90d": 26009,
-    "filings_yoy_90d": 24856,
+    "filings_current_90d": 26259,
+    "filings_prev_90d": 26001,
+    "filings_yoy_90d": 24848,
     "filings_vs_prev_pct": 1.0,
     "filings_vs_yoy_pct": 5.7,
-    "due_vs_non_due_ratio_4y": 20.08,
+    "due_vs_non_due_ratio_4y": 20.09,
     "due_month_avg_filings": 11974.4,
     "non_due_month_avg_filings": 596.2,
     "quarter_due_month_share_pct": 90.9,
@@ -44,7 +44,7 @@
     {
       "severity": "high",
       "title": "Strong seasonal pattern",
-      "detail": "Due-cycle months average 20.08x filing volume vs other months."
+      "detail": "Due-cycle months average 20.09x filing volume vs other months."
     },
     {
       "severity": "medium",
