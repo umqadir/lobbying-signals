@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-07T23:35:24.532134+00:00",
+  "generated_at": "2026-12-08T21:45:09.794322+00:00",
   "filings": [
+    {
+      "id": 595562,
+      "uuid": "acd24c74-9963-41d5-a2db-78873c43a366",
+      "date": "2026-12-08T10:12:34-05:00",
+      "client": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY",
+      "registrant": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY",
+      "income": 180000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Technology",
+      "domains": [
+        "Technology",
+        "Education and Social Policy",
+        "Defense and Security"
+      ],
+      "topics": [
+        "Cybersecurity",
+        "Science Research Funding"
+      ],
+      "entities": [
+        "Department of Commerce",
+        "Senate",
+        "House of Representatives",
+        "OMB",
+        "HHS",
+        "Department of Energy",
+        "White House",
+        "OSTP",
+        "Executive Office of the President"
+      ],
+      "legislation": []
+    },
     {
       "id": 595558,
       "uuid": "49b89a6a-ac98-4368-8bc6-117cefc4e055",
@@ -125,6 +157,21 @@
       "legislation": []
     },
     {
+      "id": 595561,
+      "uuid": "c6704767-6d1f-469c-b0c1-cd6c0a3db25b",
+      "date": "2026-12-04T18:30:36-05:00",
+      "client": "74990",
+      "registrant": "HUELLMANTEL & AFFILIATES",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
+    },
+    {
       "id": 590772,
       "uuid": "9424baa4-b397-4feb-89f6-c37aae4341a3",
       "date": "2026-12-04T16:50:26-05:00",
@@ -143,6 +190,21 @@
       "entities": [
         "Treasury"
       ],
+      "legislation": []
+    },
+    {
+      "id": 595560,
+      "uuid": "9041c4e6-f3ba-497a-a954-9148bfe7b6c1",
+      "date": "2026-12-04T15:59:44-05:00",
+      "client": "AMERICAN GROWTH AND INNOVATION FORUM",
+      "registrant": "LIGHTHOUSE STRATEGIES LLC",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
       "legislation": []
     },
     {
@@ -185,6 +247,21 @@
         "Ryan White Care Act",
         "End Upsurging Resistance Act"
       ]
+    },
+    {
+      "id": 595559,
+      "uuid": "9663d79e-9bbd-457f-97e6-2f9ca38dc389",
+      "date": "2026-12-04T14:56:22-05:00",
+      "client": "AXON ENTERPRISE, INC.",
+      "registrant": "HUELLMANTEL & AFFILIATES",
+      "income": 60000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
     },
     {
       "id": 590770,
@@ -6601,105 +6678,6 @@
         "Senate",
         "House of Representatives",
         "Department of Veterans Affairs"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 580793,
-      "uuid": "59043a64-72ca-4086-8183-a18b26e8f40e",
-      "date": "2026-11-18T11:36:15-05:00",
-      "client": "GOLD STAR SPOUSES OF AMERICA, INC.",
-      "registrant": "THE NIMITZ GROUP LLC",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 2,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "General: Veterans",
-        "General: Defense"
-      ],
-      "entities": [
-        "Department of Defense",
-        "Senate",
-        "House of Representatives",
-        "White House",
-        "Department of Veterans Affairs"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 580792,
-      "uuid": "44ae93a3-3bce-4b99-b47d-1a647ba9f920",
-      "date": "2026-11-18T11:31:56-05:00",
-      "client": "AMVETS/AMERICAN VETERANS",
-      "registrant": "AMVETS/AMERICAN VETERANS",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 2,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security",
-        "Finance and Tax"
-      ],
-      "topics": [
-        "General: Veterans",
-        "General: Taxation"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Department of Veterans Affairs"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 580791,
-      "uuid": "85d55942-9b74-46b5-8516-8a0799c0ef87",
-      "date": "2026-11-18T11:29:14-05:00",
-      "client": "AMVETS/AMERICAN VETERANS",
-      "registrant": "AMVETS/AMERICAN VETERANS",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security",
-        "Finance and Tax"
-      ],
-      "topics": [
-        "General: Veterans",
-        "General: Taxation"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Department of Veterans Affairs"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 580790,
-      "uuid": "2e48fde3-a4eb-40d4-b0a8-06bb17d7327e",
-      "date": "2026-11-18T10:59:38-05:00",
-      "client": "NEW DAWN LABS LLC",
-      "registrant": "WAYPOINT CONSULTING, LLC",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Technology",
-      "domains": [
-        "Technology"
-      ],
-      "topics": [
-        "General: Science Technology"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Army Corps of Engineers"
       ],
       "legislation": []
     }
