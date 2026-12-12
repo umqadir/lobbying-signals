@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:01:17.891110+00:00",
+  "generated_at": "2026-12-12T03:01:19.661844+00:00",
   "frame": "quarter",
   "frame_label": "Q3 2026",
   "status": "needs_attention",
@@ -17,24 +17,24 @@
     "errors": 0
   },
   "metrics": {
-    "mentions_current_quarter": 45523,
+    "mentions_current_quarter": 45540,
     "mentions_baseline_quarter": 44504,
     "mentions_vs_yoy_pct": 2.3,
-    "filings_current_90d": 26237,
-    "filings_prev_90d": 25996,
-    "filings_yoy_90d": 24786,
-    "filings_vs_prev_pct": 0.9,
+    "filings_current_90d": 26263,
+    "filings_prev_90d": 25994,
+    "filings_yoy_90d": 24789,
+    "filings_vs_prev_pct": 1.0,
     "filings_vs_yoy_pct": 5.9,
-    "due_vs_non_due_ratio_4y": 20.09,
-    "due_month_avg_filings": 11974.3,
-    "non_due_month_avg_filings": 596.1,
+    "due_vs_non_due_ratio_4y": 20.07,
+    "due_month_avg_filings": 11974.1,
+    "non_due_month_avg_filings": 596.6,
     "quarter_due_month_share_pct": 90.9,
     "coverage_recent_90d_pct": 96.3,
     "coverage_all_time_pct": 95.7,
     "legislation_dropped_pct": 5.3,
     "legislation_normalized_pct": 62.2,
     "top_topic_share_pct": 16.64,
-    "top5_topic_share_pct": 32.06,
+    "top5_topic_share_pct": 32.05,
     "secular_change_pct": 45.4,
     "secular_cagr_pct": 7.78,
     "secular_start_year": 2020,
@@ -44,7 +44,7 @@
     {
       "severity": "high",
       "title": "Strong seasonal pattern",
-      "detail": "Due-cycle months average 20.09x filing volume vs other months."
+      "detail": "Due-cycle months average 20.07x filing volume vs other months."
     },
     {
       "severity": "medium",
@@ -59,7 +59,7 @@
     {
       "severity": "low",
       "title": "Top-topic concentration",
-      "detail": "Top topic accounts for 16.64% of Q3 2026 extracted mentions (top 5 = 32.06%)."
+      "detail": "Top topic accounts for 16.64% of Q3 2026 extracted mentions (top 5 = 32.05%)."
     }
   ]
 }
