@@ -1,6 +1,599 @@
 {
-  "generated_at": "2026-12-19T15:23:54.232647+00:00",
+  "generated_at": "2026-12-20T12:58:18.121054+00:00",
   "filings": [
+    {
+      "id": 605232,
+      "uuid": "8126f861-d9ec-41db-9d78-38da6d5e0eed",
+      "date": "2026-12-20T06:11:52-05:00",
+      "client": "WELLHEAD ELECTRIC COMPANY",
+      "registrant": "THINK POLICY CONSULTING, LLC",
+      "income": 15000.0,
+      "year": 2026,
+      "quarter": 1,
+      "domain": "Energy and Environment",
+      "domains": [
+        "Energy and Environment"
+      ],
+      "topics": [
+        "Renewable Energy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 605231,
+      "uuid": "f6cd5c13-1c00-40f6-9f53-078ceb342600",
+      "date": "2026-12-19T15:11:15-05:00",
+      "client": "PARATEK PHARMACEUTICALS",
+      "registrant": "PARATEK PHARMACEUTICALS",
+      "income": 20000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget"
+      ],
+      "topics": [
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "OMB",
+        "Department of Defense",
+        "HHS",
+        "Department of Veterans Affairs"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 605230,
+      "uuid": "bea544a6-f38d-497f-b119-aa5ab223d578",
+      "date": "2026-12-19T13:19:48-05:00",
+      "client": "BRAVO ORDNANCE",
+      "registrant": "FRONTERA GROUP",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization",
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "Defense Appropriations National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605229,
+      "uuid": "42edbd5e-ec7b-4082-8325-a7658fbef820",
+      "date": "2026-12-19T13:16:30-05:00",
+      "client": "ARMAMENTS RESEARCH COMPANY",
+      "registrant": "FRONTERA GROUP",
+      "income": 18000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization",
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605228,
+      "uuid": "2563db81-2c07-495f-b677-ab8f8070cfc5",
+      "date": "2026-12-19T13:12:12-05:00",
+      "client": "EOTECH",
+      "registrant": "FRONTERA GROUP",
+      "income": 45000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605227,
+      "uuid": "3583ba81-d476-4c12-84f6-e4823e391fd5",
+      "date": "2026-12-19T13:11:18-05:00",
+      "client": "ULYSSES ECOSYSTEMS ENGINEERING",
+      "registrant": "FRONTERA GROUP",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization",
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605226,
+      "uuid": "ebbf088a-0c7f-45e6-b561-20333a941ec4",
+      "date": "2026-12-19T13:10:31-05:00",
+      "client": "GL\u012aD TECHNOLOGIES",
+      "registrant": "FRONTERA GROUP",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605225,
+      "uuid": "968e3068-916d-43ef-9664-1da79a003b83",
+      "date": "2026-12-19T13:09:32-05:00",
+      "client": "TERRANOVA INC",
+      "registrant": "FRONTERA GROUP",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
+    },
+    {
+      "id": 605224,
+      "uuid": "cac563dd-1dac-40d7-8da3-cbca4a946d00",
+      "date": "2026-12-19T13:08:10-05:00",
+      "client": "HERTHA METALS",
+      "registrant": "FRONTERA GROUP",
+      "income": 22500.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security",
+        "Industry and Business"
+      ],
+      "topics": [
+        "General: Defense",
+        "General: Manufacturing"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 605223,
+      "uuid": "b638a1c7-358c-4b30-b2e2-f9657f309108",
+      "date": "2026-12-19T13:06:58-05:00",
+      "client": "WINGXPAND",
+      "registrant": "FRONTERA GROUP",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 1,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
+    },
+    {
+      "id": 605222,
+      "uuid": "2556e3e6-5eae-4851-b5b2-25ac388dc925",
+      "date": "2026-12-19T13:05:43-05:00",
+      "client": "OBSIDIA SEMICONDUCTORS",
+      "registrant": "FRONTERA GROUP",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization",
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605221,
+      "uuid": "8bc3a63c-40f9-42e8-b0a1-dae87fc0ca07",
+      "date": "2026-12-19T13:04:57-05:00",
+      "client": "SAALEX CORPORATION",
+      "registrant": "FRONTERA GROUP",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605220,
+      "uuid": "0d548580-4f5a-4714-b75c-3098f8363c4f",
+      "date": "2026-12-19T13:03:46-05:00",
+      "client": "SAALEX CORPORATION",
+      "registrant": "FRONTERA GROUP",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605219,
+      "uuid": "dddcc464-a7ea-4a1e-936a-03dd7d9ac501",
+      "date": "2026-12-19T13:02:34-05:00",
+      "client": "OBSIDIA SEMICONDUCTORS",
+      "registrant": "FRONTERA GROUP",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization",
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605218,
+      "uuid": "3b1831fe-9895-4fa7-b7a7-9bc507667c3c",
+      "date": "2026-12-19T13:00:30-05:00",
+      "client": "WINGXPAND",
+      "registrant": "FRONTERA GROUP",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
+    },
+    {
+      "id": 605217,
+      "uuid": "439aaf39-f15c-44b9-ab6e-e40269380c9a",
+      "date": "2026-12-19T12:58:47-05:00",
+      "client": "HERTHA METALS",
+      "registrant": "FRONTERA GROUP",
+      "income": 22500.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security",
+        "Industry and Business"
+      ],
+      "topics": [
+        "General: Defense",
+        "General: Manufacturing"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 605216,
+      "uuid": "0e43e9d8-aae0-4ac0-8f80-980e1034103d",
+      "date": "2026-12-19T12:57:09-05:00",
+      "client": "POSEIDON AEROSPACE",
+      "registrant": "FRONTERA GROUP",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 605215,
+      "uuid": "f49342db-785e-4fa2-8de3-c69ec52a2f21",
+      "date": "2026-12-19T12:54:19-05:00",
+      "client": "TERRANOVA INC",
+      "registrant": "FRONTERA GROUP",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
+    },
+    {
+      "id": 605214,
+      "uuid": "9fe6d6bb-625d-456e-a88e-8920bea2d5cf",
+      "date": "2026-12-19T12:53:21-05:00",
+      "client": "GL\u012aD TECHNOLOGIES",
+      "registrant": "FRONTERA GROUP",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605213,
+      "uuid": "f8b3a55b-6176-430d-9e8c-f8f1af206304",
+      "date": "2026-12-19T12:52:19-05:00",
+      "client": "MAVRIK",
+      "registrant": "FRONTERA GROUP",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Industry and Business",
+      "domains": [
+        "Industry and Business"
+      ],
+      "topics": [
+        "Defense Authorization"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605212,
+      "uuid": "1b82c044-b34d-4897-b23a-3e1392d1af84",
+      "date": "2026-12-19T12:50:17-05:00",
+      "client": "ULYSSES ECOSYSTEMS ENGINEERING",
+      "registrant": "FRONTERA GROUP",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization",
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605211,
+      "uuid": "4aaae258-938d-4f67-a512-716b175cbff6",
+      "date": "2026-12-19T12:49:35-05:00",
+      "client": "ACTIONSTREAMER",
+      "registrant": "FRONTERA GROUP",
+      "income": 18000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 605210,
+      "uuid": "b86a9568-4a22-452d-8748-0cd8caa2245e",
+      "date": "2026-12-19T12:46:58-05:00",
+      "client": "VIXIV",
+      "registrant": "FRONTERA GROUP",
+      "income": 15000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization",
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605209,
+      "uuid": "21015e80-7bf6-4e1c-a30e-8bf5794dbb2b",
+      "date": "2026-12-19T12:46:13-05:00",
+      "client": "BRAVO ORDNANCE",
+      "registrant": "FRONTERA GROUP",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization",
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "Defense Appropriations National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605208,
+      "uuid": "cc4c5e14-ba71-4184-b43d-1a1a38960b09",
+      "date": "2026-12-19T12:45:14-05:00",
+      "client": "ARMAMENTS RESEARCH COMPANY",
+      "registrant": "FRONTERA GROUP",
+      "income": 18000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization",
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "National Defense Authorization Act"
+      ]
+    },
+    {
+      "id": 605207,
+      "uuid": "579cfc4a-36c1-493f-8516-ca575ebf63ee",
+      "date": "2026-12-19T12:44:22-05:00",
+      "client": "EOTECH",
+      "registrant": "FRONTERA GROUP",
+      "income": 45000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Defense Authorization"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "National Defense Authorization Act"
+      ]
+    },
     {
       "id": 600563,
       "uuid": "a630e2a9-9c6f-4786-994a-b0e4bb4bb845",
@@ -6474,567 +7067,6 @@
       "domains": [],
       "topics": [],
       "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 590770,
-      "uuid": "d8215024-01ca-4697-ad2b-05513eec4460",
-      "date": "2026-12-04T14:20:15-05:00",
-      "client": "GAURDANT HEALTH",
-      "registrant": "JEFFREY J. KIMBELL & ASSOCIATES, INC.",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 590769,
-      "uuid": "6b5284e0-4468-4f25-a6f9-96f64ac15821",
-      "date": "2026-12-04T14:16:41-05:00",
-      "client": "TRANSALTA CORPORATION",
-      "registrant": "RICH FEUER ANDERSON",
-      "income": 50000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 590768,
-      "uuid": "02cf4d97-6e99-4b9f-b734-88da9521882e",
-      "date": "2026-12-04T14:12:08-05:00",
-      "client": "INVESTMENT COMPANY INSTITUTE",
-      "registrant": "RICH FEUER ANDERSON",
-      "income": 60000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 590767,
-      "uuid": "96fdac55-1f61-4231-844a-757f3dd29543",
-      "date": "2026-12-04T14:02:20-05:00",
-      "client": "MEWBOURNE OIL COMPANY",
-      "registrant": "RICH FEUER ANDERSON",
-      "income": 50000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 590766,
-      "uuid": "a1efbaf9-0b1e-4892-82e6-fcf44311a4a6",
-      "date": "2026-12-04T13:59:30-05:00",
-      "client": "MEWBOURNE OIL COMPANY",
-      "registrant": "RICH FEUER ANDERSON",
-      "income": 50000.0,
-      "year": 2026,
-      "quarter": 2,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 590765,
-      "uuid": "c20f3d1c-7d80-4c1a-9814-e58a1723c241",
-      "date": "2026-12-04T13:53:56-05:00",
-      "client": "MEWBOURNE OIL COMPANY",
-      "registrant": "RICH FEUER ANDERSON",
-      "income": 50000.0,
-      "year": 2026,
-      "quarter": 1,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 590757,
-      "uuid": "c2b2ccb1-d363-4e72-8f62-9577ca615a8b",
-      "date": "2026-12-04T13:50:24-05:00",
-      "client": "MEWBOURNE OIL COMPANY",
-      "registrant": "RICH FEUER ANDERSON",
-      "income": 50000.0,
-      "year": 2025,
-      "quarter": 4,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 590756,
-      "uuid": "cfc8f8fd-cd61-42b2-bd0d-2e5a22161445",
-      "date": "2026-12-04T13:46:47-05:00",
-      "client": "MEWBOURNE OIL COMPANY",
-      "registrant": "RICH FEUER ANDERSON",
-      "income": 50000.0,
-      "year": 2025,
-      "quarter": 3,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 590755,
-      "uuid": "cff1a91b-4bbf-49ef-ae5d-031ff09eadfb",
-      "date": "2026-12-04T13:41:07-05:00",
-      "client": "MEWBOURNE OIL COMPANY",
-      "registrant": "RICH FEUER ANDERSON",
-      "income": 50000.0,
-      "year": 2025,
-      "quarter": 2,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 590754,
-      "uuid": "cef44b6e-9ddb-49a7-ba49-fb024aba24d9",
-      "date": "2026-12-04T13:37:33-05:00",
-      "client": "MEWBOURNE OIL COMPANY",
-      "registrant": "RICH FEUER ANDERSON",
-      "income": 30000.0,
-      "year": 2025,
-      "quarter": 1,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 590753,
-      "uuid": "8395dadd-0079-4019-acfb-6fdb2edf8d72",
-      "date": "2026-12-04T13:00:05-05:00",
-      "client": "SIRIUS XM RADIO, INC",
-      "registrant": "THE FERRARO GROUP",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Technology",
-      "domains": [
-        "Technology"
-      ],
-      "topics": [
-        "General: Communications Broadcasting",
-        "General: Copyright Patent Trademark"
-      ],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 590752,
-      "uuid": "a0f1ef04-3427-48b9-a2a5-e3a3f6689445",
-      "date": "2026-12-04T12:49:05-05:00",
-      "client": "AMERICAN HELLENIC INSTITUTE, FORMERLY KNOWN AS AMERICAN HELLENIC INSTITUTE P.A.C",
-      "registrant": "AMERICAN HELLENIC INSTITUTE, FORMERLY KNOWN AS AMERICAN HELLENIC INSTITUTE P.A.C",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security",
-        "Energy and Environment",
-        "Trade"
-      ],
-      "topics": [
-        "Foreign Relations and Diplomacy"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "H.R. 2510 (119th Congress) \u2014 American-Hellenic-Israeli Eastern Mediterranean Counterterrorism and Maritime Security Partnership Act of 2025",
-        "H.R. 3307 (119th Congress) \u2014 Eastern Mediterranean Gateway Act"
-      ]
-    },
-    {
-      "id": 590751,
-      "uuid": "febda10b-5d07-434e-86c2-78de320d4183",
-      "date": "2026-12-04T10:37:29-05:00",
-      "client": "SPACE FRONTIER FOUNDATION",
-      "registrant": "AARON OESTERLE",
-      "income": 6000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Industry and Business",
-      "domains": [
-        "Industry and Business"
-      ],
-      "topics": [
-        "General: Aerospace"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "NASA"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 590750,
-      "uuid": "51150cfc-eb4a-4e0b-8d5e-d4ec260095c5",
-      "date": "2026-12-04T10:36:19-05:00",
-      "client": "NATIONAL SPACE SOCIETY",
-      "registrant": "AARON OESTERLE",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Industry and Business",
-      "domains": [
-        "Industry and Business"
-      ],
-      "topics": [
-        "Space and Aerospace Policy"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "OMB",
-        "NASA"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 590749,
-      "uuid": "4ea87b18-ccf9-4edd-b921-427f3c3ae6ce",
-      "date": "2026-12-03T21:57:43-05:00",
-      "client": "MR. TOBIAS PETER NOSKWITH",
-      "registrant": "MR. TOBIAS PETER NOSKWITH",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security",
-        "Transportation",
-        "Energy and Environment"
-      ],
-      "topics": [
-        "General: Defense",
-        "General: Intelligence",
-        "General: Marine Fishing",
-        "General: Environment",
-        "General: Rel",
-        "General: Civil Rights"
-      ],
-      "entities": [
-        "House of Representatives",
-        "Congress",
-        "Department of Commerce"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 590748,
-      "uuid": "21f1062e-1988-4bf7-98d7-2d52fc02fa5c",
-      "date": "2026-12-03T21:54:25-05:00",
-      "client": "MR. TOBIAS PETER NOSKWITH",
-      "registrant": "MR. TOBIAS PETER NOSKWITH",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 2,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security",
-        "Transportation",
-        "Energy and Environment"
-      ],
-      "topics": [
-        "General: Defense",
-        "General: Intelligence",
-        "General: Marine Fishing",
-        "General: Environment",
-        "General: Rel",
-        "General: Civil Rights"
-      ],
-      "entities": [
-        "House of Representatives",
-        "Congress"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 590747,
-      "uuid": "34423607-48c8-4b6a-baa9-54ae1f876530",
-      "date": "2026-12-03T21:53:05-05:00",
-      "client": "MR. TOBIAS PETER NOSKWITH",
-      "registrant": "MR. TOBIAS PETER NOSKWITH",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 1,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security",
-        "Transportation",
-        "Energy and Environment"
-      ],
-      "topics": [
-        "General: Defense",
-        "General: Intelligence",
-        "General: Marine Fishing",
-        "General: Environment",
-        "General: Rel",
-        "General: Civil Rights"
-      ],
-      "entities": [
-        "House of Representatives",
-        "Congress",
-        "Senate",
-        "White House",
-        "Department of Defense",
-        "Treasury",
-        "Army Corps of Engineers"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 590703,
-      "uuid": "976a71fe-51dc-4755-bccd-0cdb335e73a2",
-      "date": "2026-12-03T21:42:33-05:00",
-      "client": "MR. TOBIAS PETER NOSKWITH",
-      "registrant": "MR. TOBIAS PETER NOSKWITH",
-      "income": 0.0,
-      "year": 2025,
-      "quarter": 4,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security",
-        "Transportation",
-        "Energy and Environment"
-      ],
-      "topics": [
-        "General: Defense",
-        "General: Intelligence",
-        "General: Marine Fishing",
-        "General: Environment",
-        "General: Rel",
-        "General: Civil Rights"
-      ],
-      "entities": [
-        "House of Representatives",
-        "Congress"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 590702,
-      "uuid": "7c417232-ed86-48d7-9bc5-dd6a4d2d1dc0",
-      "date": "2026-12-03T21:41:44-05:00",
-      "client": "MR. TOBIAS PETER NOSKWITH",
-      "registrant": "MR. TOBIAS PETER NOSKWITH",
-      "income": 0.0,
-      "year": 2025,
-      "quarter": 3,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security",
-        "Transportation",
-        "Energy and Environment"
-      ],
-      "topics": [
-        "General: Defense",
-        "General: Intelligence",
-        "General: Marine Fishing",
-        "General: Environment",
-        "General: Rel",
-        "General: Civil Rights"
-      ],
-      "entities": [
-        "House of Representatives",
-        "Congress"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 590701,
-      "uuid": "cbdd0091-f48a-4652-b485-ed502fb38ca8",
-      "date": "2026-12-03T21:38:23-05:00",
-      "client": "MR. TOBIAS PETER NOSKWITH",
-      "registrant": "MR. TOBIAS PETER NOSKWITH",
-      "income": 0.0,
-      "year": 2025,
-      "quarter": 2,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security",
-        "Transportation",
-        "Energy and Environment"
-      ],
-      "topics": [
-        "General: Defense",
-        "General: Intelligence",
-        "General: Marine Fishing",
-        "General: Environment",
-        "General: Rel",
-        "General: Civil Rights"
-      ],
-      "entities": [
-        "House of Representatives",
-        "Congress"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 590746,
-      "uuid": "c5c55394-caf8-4692-9822-a8beb1913d8b",
-      "date": "2026-12-03T19:06:22-05:00",
-      "client": "VIASAT, INC.",
-      "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
-      "income": 50000.0,
-      "year": 2026,
-      "quarter": 2,
-      "domain": "Technology",
-      "domains": [
-        "Technology"
-      ],
-      "topics": [
-        "General: Communications Broadcasting"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "White House",
-        "FCC"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 590745,
-      "uuid": "aafaeb3b-e6b0-4a40-9307-4060a7b4a144",
-      "date": "2026-12-03T19:05:23-05:00",
-      "client": "VIASAT, INC.",
-      "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
-      "income": 150000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Technology",
-      "domains": [
-        "Technology"
-      ],
-      "topics": [
-        "General: Communications Broadcasting"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "White House",
-        "FCC"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 590744,
-      "uuid": "bcb02aa5-8fd0-4878-9fe1-0b5f16b9f425",
-      "date": "2026-12-03T19:03:59-05:00",
-      "client": "THE AMERICAN BORDER STORY ACTION",
-      "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
-      "income": 40000.0,
-      "year": 2026,
-      "quarter": 1,
-      "domain": "Labor and Immigration",
-      "domains": [
-        "Labor and Immigration"
-      ],
-      "topics": [
-        "General: Immigration"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "White House"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 590743,
-      "uuid": "3b2fb751-03c9-4268-b05e-a74a6c40ad76",
-      "date": "2026-12-03T19:02:33-05:00",
-      "client": "THE AMERICAN BORDER STORY ACTION",
-      "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
-      "income": 40000.0,
-      "year": 2026,
-      "quarter": 2,
-      "domain": "Labor and Immigration",
-      "domains": [
-        "Labor and Immigration"
-      ],
-      "topics": [
-        "General: Immigration"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "White House"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 590764,
-      "uuid": "aacb59fa-de1d-495b-bb40-1f3ad0239891",
-      "date": "2026-12-03T18:56:58-05:00",
-      "client": "STATE FARM",
-      "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
-      "income": 40000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Finance and Tax",
-      "domains": [
-        "Finance and Tax"
-      ],
-      "topics": [
-        "General: Insurance"
-      ],
-      "entities": [
-        "White House"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 590742,
-      "uuid": "327cb453-12c5-44f0-a57e-7e9465ae2cf4",
-      "date": "2026-12-03T18:52:30-05:00",
-      "client": "SILVER MAPLE MARKETING LLC",
-      "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
-      "income": 50000.0,
-      "year": 2026,
-      "quarter": 2,
-      "domain": "Industry and Business",
-      "domains": [
-        "Industry and Business"
-      ],
-      "topics": [
-        "General: Sports Athletics"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
       "legislation": []
     }
   ]
