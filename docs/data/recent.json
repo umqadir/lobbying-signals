@@ -1,6 +1,288 @@
 {
-  "generated_at": "2026-12-23T17:02:21.219616+00:00",
+  "generated_at": "2026-12-24T17:01:49.140959+00:00",
   "filings": [
+    {
+      "id": 605296,
+      "uuid": "1f6ab3e1-9718-4dd1-ac0c-ecbf2662bd6c",
+      "date": "2026-12-24T11:37:29-05:00",
+      "client": "ASSOCIATION OF AMERICAN FEED CONTROL OFFICIALS",
+      "registrant": "GOOD AND ASSOCIATES",
+      "income": 33000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Agriculture and Food",
+      "domains": [
+        "Agriculture and Food"
+      ],
+      "topics": [
+        "Animal Welfare and Livestock"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "FDA"
+      ],
+      "legislation": [
+        "H.R. 597 (119th Congress) \u2014 PURR Act of 2025",
+        "H.R. 2203 (119th Congress) \u2014 Innovative FEED Act of 2025",
+        "Pet Food Uniform Regulatory Reform Act of 2025"
+      ]
+    },
+    {
+      "id": 605295,
+      "uuid": "279e238b-d220-44c0-bdfc-8adf2d623b74",
+      "date": "2026-12-24T11:32:16-05:00",
+      "client": "ASSOCIATION OF AMERICAN FEED CONTROL OFFICIALS",
+      "registrant": "GOOD AND ASSOCIATES",
+      "income": 22000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Agriculture and Food",
+      "domains": [
+        "Agriculture and Food"
+      ],
+      "topics": [
+        "Animal Welfare and Livestock"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "FDA"
+      ],
+      "legislation": [
+        "H.R. 597 (119th Congress) \u2014 PURR Act of 2025",
+        "H.R. 2203 (119th Congress) \u2014 Innovative FEED Act of 2025",
+        "Pet Food Uniform Regulatory Reform Act of 2025"
+      ]
+    },
+    {
+      "id": 605294,
+      "uuid": "f534d6ff-0325-40c8-99c5-ac2f1677e01f",
+      "date": "2026-12-24T10:26:40-05:00",
+      "client": "THE INDEPENDENCE FUND",
+      "registrant": "TWO BRANCH STRATEGIES",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "General: Veterans"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Department of Veterans Affairs"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 605293,
+      "uuid": "23c2ae23-f64d-4239-9c07-698f8af56df6",
+      "date": "2026-12-24T09:26:47-05:00",
+      "client": "THE FINTECH ACCORD",
+      "registrant": "WHITMER & WORRALL, LLC",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
+    },
+    {
+      "id": 605292,
+      "uuid": "8942ca3a-ece7-43e5-aaa9-3e3b253ee261",
+      "date": "2026-12-24T09:24:19-05:00",
+      "client": "MASSACHUSETTS BIOTECHNOLOGY COUNCIL",
+      "registrant": "PARK STREET STRATEGIES, LLC",
+      "income": 15000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Healthcare",
+      "domains": [
+        "Healthcare"
+      ],
+      "topics": [
+        "General: Medicare Medicaid"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "CMS"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 605291,
+      "uuid": "aefa3460-0eb5-44c6-a340-7f8e4c97e3cd",
+      "date": "2026-12-24T07:46:24-05:00",
+      "client": "MID-SIZED BANK COALITION OF AMERICA",
+      "registrant": "MINDSET ADVOCACY, LLC",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Other",
+      "domains": [
+        "Other"
+      ],
+      "topics": [
+        "Banking and Financial Regulation"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Treasury",
+        "FDIC"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 605290,
+      "uuid": "86eabeb6-6fae-4db6-bd53-9716d0c3232a",
+      "date": "2026-12-24T07:46:00-05:00",
+      "client": "EVGO SERVICES LLC",
+      "registrant": "MINDSET ADVOCACY, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Transportation",
+      "domains": [
+        "Transportation",
+        "Energy and Environment",
+        "Finance and Tax"
+      ],
+      "topics": [
+        "Electric Vehicles"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Department of Energy"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 605289,
+      "uuid": "c3d15be4-cfe1-49dc-a0a1-5eab18b26941",
+      "date": "2026-12-23T19:03:03-05:00",
+      "client": "SIOUX HONEY ASSOCIATION",
+      "registrant": "GOOD AND ASSOCIATES",
+      "income": 36000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Agriculture and Food",
+      "domains": [
+        "Agriculture and Food",
+        "Trade"
+      ],
+      "topics": [
+        "Farm Policy",
+        "Immigration and Visas",
+        "Tariffs and Trade Enforcement"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "USDA",
+        "CBP",
+        "USTR"
+      ],
+      "legislation": [
+        "S. 3543 (119th Congress) \u2014 Trade Cheating Restitution Act of 2025"
+      ]
+    },
+    {
+      "id": 605288,
+      "uuid": "ac5dc7ae-b5a1-49cf-b7a8-d2d42d0ca7a6",
+      "date": "2026-12-23T19:00:00-05:00",
+      "client": "SIOUX HONEY ASSOCIATION",
+      "registrant": "GOOD AND ASSOCIATES",
+      "income": 36000.0,
+      "year": 2026,
+      "quarter": 3,
+      "domain": "Agriculture and Food",
+      "domains": [
+        "Agriculture and Food",
+        "Trade"
+      ],
+      "topics": [
+        "Farm Policy",
+        "Immigration and Visas",
+        "Tariffs and Trade Enforcement"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "USDA",
+        "CBP",
+        "USTR"
+      ],
+      "legislation": [
+        "S. 3543 (119th Congress) \u2014 Trade Cheating Restitution Act of 2025"
+      ]
+    },
+    {
+      "id": 605287,
+      "uuid": "c0582c2b-0806-463e-a5a1-3e625523ba90",
+      "date": "2026-12-23T15:27:10-05:00",
+      "client": "MISSION METRICS CORP DBA IMPACT GENOME",
+      "registrant": "LUBBERS ENTERPRISES, INC.",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
+    },
+    {
+      "id": 605286,
+      "uuid": "e19b0476-499e-4de5-b2fd-30b20ee99a0b",
+      "date": "2026-12-23T13:36:03-05:00",
+      "client": "ATHENA SECURITY, INC.",
+      "registrant": "DEVEAU BURR GROUP, LLC",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
+    },
+    {
+      "id": 605285,
+      "uuid": "6adc8e70-b5dc-4864-b893-1d932128898d",
+      "date": "2026-12-23T13:09:00-05:00",
+      "client": "LIFELONG",
+      "registrant": "DESIMONE CONSULTING, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Healthcare",
+      "domains": [
+        "Healthcare",
+        "Government and Budget"
+      ],
+      "topics": [
+        "Medicare and Medicaid",
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "H.R. 9260 (119th Congress) \u2014 Departments of Labor, Health and Human Services, and Education, and Related Agencies Appropriations Act, 2027",
+        "One Big Beautiful Bill Act",
+        "Older Americans Act"
+      ]
+    },
     {
       "id": 605284,
       "uuid": "f33a809c-a795-4be1-b9c6-bfda331fc57d",
@@ -6838,248 +7120,6 @@
         "S. 424 (119th Congress) \u2014 Retirement Fairness for Charities and Educational Institutions Act of 2025",
         "One Big Beautiful Bill Act"
       ]
-    },
-    {
-      "id": 600336,
-      "uuid": "eebbee36-47e6-4d2e-8106-555357ba1534",
-      "date": "2026-12-13T16:26:00-05:00",
-      "client": "SCHWAN'S COMPANY",
-      "registrant": "PEARSON WILCOX ADVOCACY",
-      "income": 10000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Agriculture and Food",
-      "domains": [
-        "Agriculture and Food",
-        "Government and Budget"
-      ],
-      "topics": [
-        "General: Budget Appropriations",
-        "General: Agriculture",
-        "General: Food Industry"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "FDA",
-        "USDA"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 600335,
-      "uuid": "873e1cd7-0fc9-408e-b788-4d0b61028fd8",
-      "date": "2026-12-13T14:36:22-05:00",
-      "client": "CLASSIFIED POLITICAL CONSULTANTS LLC.",
-      "registrant": "CLASSIFIED POLITICAL CONSULTANTS LLC.",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 600334,
-      "uuid": "07812e54-c389-4c96-b521-2618b5295df0",
-      "date": "2026-12-13T14:35:33-05:00",
-      "client": "CLASSIFIED POLITICAL CONSULTANTS LLC.",
-      "registrant": "CLASSIFIED POLITICAL CONSULTANTS LLC.",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 595616,
-      "uuid": "f61e9faa-9109-455e-839f-2881c18799cf",
-      "date": "2026-12-11T15:56:51-05:00",
-      "client": "AUTOMOTIVE COALITION FOR TRAFFIC SAFETY",
-      "registrant": "O'KEEFFE SHAHMORADI STRATEGIES, LLC",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Transportation",
-      "domains": [
-        "Transportation"
-      ],
-      "topics": [
-        "General: Automotive"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 595615,
-      "uuid": "2d72f741-e5b8-46b0-8d26-93abc0b1b17a",
-      "date": "2026-12-11T15:54:47-05:00",
-      "client": "SOUTHWEST AIRLINES",
-      "registrant": "O'KEEFFE SHAHMORADI STRATEGIES, LLC",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Transportation",
-      "domains": [
-        "Transportation"
-      ],
-      "topics": [
-        "Aviation Policy",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "FAA"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 595614,
-      "uuid": "442a4d25-e95c-4ecc-80c4-8585276568d0",
-      "date": "2026-12-11T15:52:00-05:00",
-      "client": "AMERICAN TRUCKING ASSOCIATIONS",
-      "registrant": "O'KEEFFE SHAHMORADI STRATEGIES, LLC",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Transportation",
-      "domains": [
-        "Transportation"
-      ],
-      "topics": [
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 595613,
-      "uuid": "8ae28d4c-07ee-4e9d-a753-d5399cde0211",
-      "date": "2026-12-11T15:50:58-05:00",
-      "client": "GENERAL AVIATION MANUFACTURERS ASSOCIATION",
-      "registrant": "O'KEEFFE SHAHMORADI STRATEGIES, LLC",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Transportation",
-      "domains": [
-        "Transportation"
-      ],
-      "topics": [
-        "Aviation Policy",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "FAA"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 595612,
-      "uuid": "940753e7-d399-4121-b6dd-bb0d84ed7ded",
-      "date": "2026-12-11T15:49:46-05:00",
-      "client": "AMERICAN ASSOCIATION OF AIRPORT EXECUTIVES",
-      "registrant": "O'KEEFFE SHAHMORADI STRATEGIES, LLC",
-      "income": 20000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Transportation",
-      "domains": [
-        "Transportation"
-      ],
-      "topics": [
-        "Aviation Policy",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "FAA"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 595611,
-      "uuid": "dabdd689-a231-4be3-867a-1b5944e9bf8b",
-      "date": "2026-12-11T15:45:51-05:00",
-      "client": "BARK TECHNOLOGIES, INC.",
-      "registrant": "INVARIANT LLC",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 595610,
-      "uuid": "86b69099-1697-44c1-9b6e-481824aa6710",
-      "date": "2026-12-11T15:45:14-05:00",
-      "client": "CONCRETE MASONRY AND HARDSCAPES ASSOCIATION (FORMERLY NAT'L CONCRETEMASONRYASSN)",
-      "registrant": "O'KEEFFE SHAHMORADI STRATEGIES, LLC",
-      "income": 20000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Industry and Business",
-      "domains": [
-        "Industry and Business"
-      ],
-      "topics": [
-        "General: Manufacturing"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "Promotion Act"
-      ]
-    },
-    {
-      "id": 595609,
-      "uuid": "cdbf4afa-493f-4f4c-bf57-3491e9b220d9",
-      "date": "2026-12-11T15:42:36-05:00",
-      "client": "CITY OF CALUMET CITY",
-      "registrant": "O'KEEFFE SHAHMORADI STRATEGIES, LLC",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 595608,
-      "uuid": "caaa7370-55d8-4cbe-accb-ff8fee6a45ba",
-      "date": "2026-12-11T15:21:56-05:00",
-      "client": "SPARK CLIMATE SOLUTIONS",
-      "registrant": "INVARIANT LLC",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
     }
   ]
 }
