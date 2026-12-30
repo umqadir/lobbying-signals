@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:42:41.825954+00:00",
+  "generated_at": "2026-12-30T17:27:23.037378+00:00",
   "frame": "quarter",
   "frame_label": "Q3 2026",
   "status": "needs_attention",
@@ -20,19 +20,19 @@
     "mentions_current_quarter": 45632,
     "mentions_baseline_quarter": 44503,
     "mentions_vs_yoy_pct": 2.5,
-    "filings_current_90d": 26243,
-    "filings_prev_90d": 25823,
-    "filings_yoy_90d": 24622,
-    "filings_vs_prev_pct": 1.6,
-    "filings_vs_yoy_pct": 6.6,
-    "due_vs_non_due_ratio_4y": 19.85,
+    "filings_current_90d": 26236,
+    "filings_prev_90d": 25687,
+    "filings_yoy_90d": 24575,
+    "filings_vs_prev_pct": 2.1,
+    "filings_vs_yoy_pct": 6.8,
+    "due_vs_non_due_ratio_4y": 19.87,
     "due_month_avg_filings": 12110.4,
-    "non_due_month_avg_filings": 610.1,
-    "quarter_due_month_share_pct": 90.8,
+    "non_due_month_avg_filings": 609.6,
+    "quarter_due_month_share_pct": 90.9,
     "coverage_recent_90d_pct": 96.3,
     "coverage_all_time_pct": 95.7,
     "legislation_dropped_pct": 5.4,
-    "legislation_normalized_pct": 62.1,
+    "legislation_normalized_pct": 62.0,
     "top_topic_share_pct": 16.64,
     "top5_topic_share_pct": 32.06,
     "secular_change_pct": 36.1,
@@ -44,12 +44,12 @@
     {
       "severity": "high",
       "title": "Strong seasonal pattern",
-      "detail": "Due-cycle months average 19.85x filing volume vs other months."
+      "detail": "Due-cycle months average 19.87x filing volume vs other months."
     },
     {
       "severity": "medium",
       "title": "Quarter-cycle concentration",
-      "detail": "90.8% of average monthly volume falls in Jan/Apr/Jul/Oct."
+      "detail": "90.9% of average monthly volume falls in Jan/Apr/Jul/Oct."
     },
     {
       "severity": "medium",
