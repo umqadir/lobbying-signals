@@ -1,32 +1,38 @@
 {
-  "generated_at": "2026-12-31T17:42:01.518241+00:00",
-  "total_filings": 610029,
-  "total_activities": 1188347,
-  "total_extracted": 1136672,
+  "generated_at": "2027-01-01T17:56:22.276349+00:00",
+  "total_filings": 610073,
+  "total_activities": 1188410,
+  "total_extracted": 1136733,
   "extracted_pct": 95.7,
   "extraction_source": "deterministic_rules",
   "date_range": {
     "start": "2020-01-06T10:37:27.950000-05:00",
-    "end": "2026-12-31T12:25:27-05:00"
+    "end": "2027-01-01T12:52:04-05:00"
   },
   "quarters": [
     {
       "year": 2026,
+      "quarter": 4,
+      "filings": 383,
+      "income": 9620735.07
+    },
+    {
+      "year": 2026,
       "quarter": 3,
-      "filings": 25554,
+      "filings": 25555,
       "income": 1399130202.25
     },
     {
       "year": 2026,
       "quarter": 2,
-      "filings": 25622,
-      "income": 1393128039.7
+      "filings": 25623,
+      "income": 1393188039.7
     },
     {
       "year": 2026,
       "quarter": 1,
-      "filings": 25493,
-      "income": 1467551548.68
+      "filings": 25494,
+      "income": 1467591548.68
     },
     {
       "year": 2025,
@@ -51,12 +57,6 @@
       "quarter": 1,
       "filings": 23594,
       "income": 1306383300.39
-    },
-    {
-      "year": 2024,
-      "quarter": 4,
-      "filings": 22233,
-      "income": 1132148347.0
     }
   ],
   "latest_complete_quarter": {
@@ -64,7 +64,7 @@
     "quarter": 3,
     "label": "Q3 2026",
     "income": 1399130202.25,
-    "filings": 25554,
+    "filings": 25555,
     "yoy_income": 1275304003.79,
     "yoy_filings": 24722,
     "income_change_pct": 9.7
@@ -73,6 +73,6 @@
     "year": 2026,
     "quarter": 4,
     "label": "Q4 2026",
-    "filings": 0
+    "filings": 383
   }
 }
