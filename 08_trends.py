@@ -136,8 +136,10 @@ KNOWN_ACT_PATTERNS = [
     (re.compile(r'\b(?:u\.?s\.?|united states) innovation and competition act\b', re.I), 'U.S. Innovation and Competition Act'),
     (re.compile(r'\bamerica competes act\b', re.I), 'America COMPETES Act'),
     (re.compile(r'\bfor the people act\b', re.I), 'For the People Act'),
+    (re.compile(r'\bclean future act\b', re.I), 'CLEAN Future Act'),
     # 116th
     (re.compile(r'\bmoving forward act\b', re.I), 'Moving Forward Act'),
+    (re.compile(r'\blower drug costs now act\b', re.I), 'Lower Drug Costs Now Act'),
     (re.compile(r'\bcoronavirus aid,? (?:relief|response),? and economic security\b', re.I), 'CARES Act'),
     (re.compile(r'\bcares act\b', re.I), 'CARES Act'),
     (re.compile(r'^economic security act$', re.I), 'CARES Act'),  # common truncation
@@ -218,9 +220,15 @@ LEGISLATION_ALIASES = {
     # U.S. Innovation and Competition Act / America COMPETES (117th)
     'S. 1260 (117th Congress)': 'U.S. Innovation and Competition Act',
     'H.R. 4521 (117th Congress)': 'America COMPETES Act',
+    # CLEAN Future Act (117th) — H.R. 1512, Pallone's House climate bill, never
+    # enacted; folds the bare number and spelling variants into the name.
+    'H.R. 1512 (117th Congress)': 'CLEAN Future Act',
     # Moving Forward Act (116th) — ~$1.5T infrastructure bill, H.R. 2, passed
     # the House 2020, never enacted; folds the bare number into the name.
     'H.R. 2 (116th Congress)': 'Moving Forward Act',
+    # Lower Drug Costs Now Act (116th) — H.R. 3, the Elijah E. Cummings
+    # drug-pricing bill, passed the House in 2019, never enacted.
+    'H.R. 3 (116th Congress)': 'Lower Drug Costs Now Act',
     # CARES Act & Families First (116th)
     'H.R. 748 (116th Congress)': 'CARES Act',
     'S. 3548 (116th Congress)': 'CARES Act',  # original Senate CARES vehicle

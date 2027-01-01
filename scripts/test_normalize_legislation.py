@@ -113,6 +113,21 @@ CASES = [
     ("Competition Act of 2021", 2021, "U.S. Innovation and Competition Act"),
     ("S. 1260", 2021, "U.S. Innovation and Competition Act"),
 
+    # CLEAN Future Act (H.R. 1512, 117th) — name / spelling / number fold;
+    # the reused number stays scoped in any other Congress.
+    ("CLEAN Future Act", 2021, "CLEAN Future Act"),
+    ("Clean Future Act", 2021, "CLEAN Future Act"),
+    ("The CLEAN Future Act", 2021, "CLEAN Future Act"),
+    ("H.R. 1512", 2021, "CLEAN Future Act"),
+    ("H.R. 1512 - CLEAN Future Act", 2025, "CLEAN Future Act"),   # name beats wrong-year number
+    ("H.R. 1512", 2023, "H.R. 1512 (118th Congress)"),           # reuse in another Congress stays scoped
+
+    # Lower Drug Costs Now Act (H.R. 3, 116th) — bare number folds to the name
+    ("Lower Drug Costs Now Act", 2020, "Lower Drug Costs Now Act"),
+    ("H.R. 3", 2020, "Lower Drug Costs Now Act"),
+    ("H.R. 3 (116th Congress)", 2024, "Lower Drug Costs Now Act"),  # Congress qual beats filing year
+    ("H.R. 3", 2026, "H.R. 3 (119th Congress)"),                    # reuse in another Congress stays scoped
+
     # Ambiguous generic fragments → dropped
     ("Jobs Act", 2022, ""),
     ("America Act", 2021, ""),
