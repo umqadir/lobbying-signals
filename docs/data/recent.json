@@ -1,6 +1,1368 @@
 {
-  "generated_at": "2027-01-01T17:57:47.814126+00:00",
+  "generated_at": "2027-01-02T16:46:37.185328+00:00",
   "filings": [
+    {
+      "id": 610129,
+      "uuid": "9eadb710-7798-445f-865a-dd46401dbc76",
+      "date": "2027-01-02T11:34:42-05:00",
+      "client": "KASASA",
+      "registrant": "KASASA",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
+    },
+    {
+      "id": 610128,
+      "uuid": "eddc247e-a28b-42b0-9bb8-c38dab9ebfc2",
+      "date": "2027-01-02T09:17:42-05:00",
+      "client": "UAW RETIREE MEDICAL BENEFITS TRUST",
+      "registrant": "ALAN REUTHER",
+      "income": 18000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Healthcare",
+      "domains": [
+        "Healthcare"
+      ],
+      "topics": [
+        "Medicare and Medicaid"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "Affordable Care Act",
+        "Improvement Act"
+      ]
+    },
+    {
+      "id": 610127,
+      "uuid": "6481ca42-4706-487f-9373-29a799400513",
+      "date": "2027-01-02T08:38:24-05:00",
+      "client": "DO-RENE DAIRY",
+      "registrant": "RUTTENKERN POLICY GROUP",
+      "income": 20000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Energy and Environment",
+      "domains": [
+        "Energy and Environment"
+      ],
+      "topics": [
+        "General: Environment"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Department of Defense",
+        "USDA",
+        "EPA"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610126,
+      "uuid": "34e7d1d0-38ad-4fd7-bd1d-4467dcaa5299",
+      "date": "2027-01-02T08:36:06-05:00",
+      "client": "RAJEN DAIRY",
+      "registrant": "RUTTENKERN POLICY GROUP",
+      "income": 20000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Energy and Environment",
+      "domains": [
+        "Energy and Environment"
+      ],
+      "topics": [
+        "General: Environment"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Department of Defense",
+        "USDA",
+        "EPA"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610125,
+      "uuid": "70e59812-f5ef-4422-9f29-138b50280111",
+      "date": "2027-01-02T08:34:13-05:00",
+      "client": "HIGHLAND DAIRY & FARM",
+      "registrant": "RUTTENKERN POLICY GROUP",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Energy and Environment",
+      "domains": [
+        "Energy and Environment"
+      ],
+      "topics": [
+        "General: Environment"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Department of Defense",
+        "USDA",
+        "EPA"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610124,
+      "uuid": "9b5df8c0-b9e6-4e65-9f8d-f47c8e2f28a5",
+      "date": "2027-01-01T18:56:12-05:00",
+      "client": "THE DAWN PROJECT",
+      "registrant": "DEFAZIO AND ASSOCIATES CONSULTING LLC",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Transportation",
+      "domains": [
+        "Transportation",
+        "Technology"
+      ],
+      "topics": [
+        "General: Transportation",
+        "General: Automotive",
+        "General: Computer Industry"
+      ],
+      "entities": [
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610123,
+      "uuid": "ef1d4700-9e96-47c8-ba26-b058edb043e4",
+      "date": "2027-01-01T16:56:40-05:00",
+      "client": "AMERICAN IMMIGRANT INVESTOR ALLIANCE",
+      "registrant": "MORRISON PUBLIC AFFAIRS GROUP",
+      "income": 20000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Labor and Immigration",
+      "domains": [
+        "Labor and Immigration"
+      ],
+      "topics": [
+        "General: Immigration"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610122,
+      "uuid": "36412e31-8dda-42f1-b37c-f351e6f14609",
+      "date": "2027-01-01T16:55:42-05:00",
+      "client": "SEAMUS LITERARY & EDITORIAL SERVICES",
+      "registrant": "MORRISON PUBLIC AFFAIRS GROUP",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Labor and Immigration",
+      "domains": [
+        "Labor and Immigration"
+      ],
+      "topics": [
+        "General: Immigration"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610121,
+      "uuid": "e7508bf0-24a1-4963-a2cb-1de30f698116",
+      "date": "2027-01-01T16:54:37-05:00",
+      "client": "AMERICAN HOSPITAL ASSOCIATION",
+      "registrant": "MORRISON PUBLIC AFFAIRS GROUP",
+      "income": 20000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Labor and Immigration",
+      "domains": [
+        "Labor and Immigration"
+      ],
+      "topics": [
+        "General: Immigration"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610120,
+      "uuid": "258b5b22-7c03-4e5b-81e8-0ed681e37e1e",
+      "date": "2027-01-01T16:53:34-05:00",
+      "client": "O'GRADY PEYTON INTERNATIONAL (USA)",
+      "registrant": "MORRISON PUBLIC AFFAIRS GROUP",
+      "income": 40000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Labor and Immigration",
+      "domains": [
+        "Labor and Immigration"
+      ],
+      "topics": [
+        "General: Immigration"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610119,
+      "uuid": "f0d9d00b-6eb6-42db-821b-41c099017f55",
+      "date": "2027-01-01T16:45:45-05:00",
+      "client": "PALS JUSTICE",
+      "registrant": "FORTIFY PUBLIC POLICY GROUP LLC",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
+    },
+    {
+      "id": 610118,
+      "uuid": "bfaa911a-6167-4a89-bf8d-293ddb303588",
+      "date": "2027-01-01T16:35:28-05:00",
+      "client": "ALLIANCE 4 AMERICAN LEADERSHIP (A4AL)",
+      "registrant": "FORTIFY PUBLIC POLICY GROUP LLC",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Finance and Tax",
+        "Trade"
+      ],
+      "topics": [
+        "Appropriations",
+        "Foreign Relations and Diplomacy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610117,
+      "uuid": "07f2e720-55f6-4dc4-b223-ba39425fda82",
+      "date": "2027-01-01T16:32:08-05:00",
+      "client": "CUSTOM BIOMETRIC WEARABLES, INC.",
+      "registrant": "GOVERNMENT SOLUTIONS LLC",
+      "income": 20000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610116,
+      "uuid": "4cd1e562-6eae-4ed6-8668-48a15da1ab99",
+      "date": "2027-01-01T16:25:36-05:00",
+      "client": "BOSSIER PARISH POLICE JURY",
+      "registrant": "GOVERNMENT SOLUTIONS LLC",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security",
+        "Labor and Immigration"
+      ],
+      "topics": [
+        "Appropriations",
+        "Cybersecurity",
+        "Artificial Intelligence",
+        "Labor and Employment"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610115,
+      "uuid": "f6bca0f2-9688-455f-9637-bc12b6dcfe03",
+      "date": "2027-01-01T15:47:54-05:00",
+      "client": "KICK ASS CONCEPTS",
+      "registrant": "KING AND CO",
+      "income": 16000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Transportation",
+      "domains": [
+        "Transportation"
+      ],
+      "topics": [
+        "General: Transportation"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610114,
+      "uuid": "19612500-9a54-4583-aeba-9a2a1e6a047d",
+      "date": "2027-01-01T15:43:29-05:00",
+      "client": "TEXAS WOMAN'S UNIVERSITY",
+      "registrant": "MR. BRIAN MAY",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
+    },
+    {
+      "id": 610113,
+      "uuid": "b2a7081e-66ab-4c2c-9db0-d346f4ce651c",
+      "date": "2027-01-01T15:22:42-05:00",
+      "client": "TEXAS SHEEP & GOAT RAISERS ASSOCIATION",
+      "registrant": "MR. BRIAN MAY",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
+    },
+    {
+      "id": 610112,
+      "uuid": "69ca9399-9322-4ba0-9f7e-4ac9d49606ae",
+      "date": "2027-01-01T15:21:54-05:00",
+      "client": "WE SODA WYOMING LP",
+      "registrant": "ROB WALLACE GROUP, LLC",
+      "income": 35000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Energy and Environment",
+      "domains": [
+        "Energy and Environment",
+        "Trade"
+      ],
+      "topics": [
+        "Tariffs and Trade Enforcement"
+      ],
+      "entities": [
+        "Senate",
+        "Department of the Interior"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610111,
+      "uuid": "380dd1d1-e87e-4937-a21f-f441f13dd34a",
+      "date": "2027-01-01T14:55:04-05:00",
+      "client": "THREE RIVERS HOSPITAL",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 5000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Healthcare"
+      ],
+      "topics": [
+        "Appropriations",
+        "Medicare and Medicaid"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610110,
+      "uuid": "15d4e41e-67a7-4fde-a0fe-3cc367a7a510",
+      "date": "2027-01-01T14:49:59-05:00",
+      "client": "WHIDBEY HEALTH",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Healthcare",
+      "domains": [
+        "Healthcare"
+      ],
+      "topics": [
+        "Medicare and Medicaid"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610109,
+      "uuid": "5086486a-949d-4161-9ee0-cd38978ac63b",
+      "date": "2027-01-01T14:49:34-05:00",
+      "client": "NEW AMERICAN INDUSTRIAL ALLIANCE",
+      "registrant": "NEW AMERICAN INDUSTRIAL ALLIANCE",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Industry and Business",
+      "domains": [
+        "Industry and Business"
+      ],
+      "topics": [
+        "General: Manufacturing"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610108,
+      "uuid": "c3bf058b-d6ec-4a8a-bb4e-2f42bfcc96b1",
+      "date": "2027-01-01T14:49:01-05:00",
+      "client": "TRIWEST HEALTHCARE ALLIANCE CORP",
+      "registrant": "THE ONEILL GROUP, LLC",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Veterans Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Department of Veterans Affairs"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610107,
+      "uuid": "546ae7fb-4cda-4e40-837d-6ccc979dcefd",
+      "date": "2027-01-01T14:48:23-05:00",
+      "client": "FRESENIUS MEDICAL CARE",
+      "registrant": "THE ONEILL GROUP, LLC",
+      "income": 30000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Defense and Security",
+      "domains": [
+        "Defense and Security"
+      ],
+      "topics": [
+        "Veterans Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Department of Veterans Affairs"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610106,
+      "uuid": "625b46dc-4382-4b06-af12-5314f03b4614",
+      "date": "2027-01-01T14:46:04-05:00",
+      "client": "ORCAS ISLAND HEALTH CARE DISTRICT",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget"
+      ],
+      "topics": [
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610105,
+      "uuid": "7c3aad25-e332-4435-a439-dbb75c89438f",
+      "date": "2027-01-01T14:42:47-05:00",
+      "client": "FERRY COUNTY HEALTH",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Healthcare"
+      ],
+      "topics": [
+        "Appropriations",
+        "Medicare and Medicaid"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610104,
+      "uuid": "ed944582-2ba8-46cc-83e6-8f9a25b83679",
+      "date": "2027-01-01T14:37:54-05:00",
+      "client": "SUMMIT PACIFIC MEDICAL CENTER",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 15000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Healthcare"
+      ],
+      "topics": [
+        "Appropriations",
+        "Medicare and Medicaid"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610103,
+      "uuid": "dfcf9772-202f-4a9a-935e-2dc8a5da60f7",
+      "date": "2027-01-01T14:37:20-05:00",
+      "client": "OTHELLO COMMUNITY HOSPITAL",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 15000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Healthcare"
+      ],
+      "topics": [
+        "Appropriations",
+        "Medicare and Medicaid"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610102,
+      "uuid": "17e5e81e-f0c6-48a2-976f-f0a4b172fe9c",
+      "date": "2027-01-01T14:36:27-05:00",
+      "client": "JAMIE'S PLACE",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget"
+      ],
+      "topics": [
+        "General: Budget Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610101,
+      "uuid": "a3351178-f0b2-45dd-85d4-a43621bc7495",
+      "date": "2027-01-01T14:35:41-05:00",
+      "client": "CITY OF BOTHELL, WA",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 15000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Transportation"
+      ],
+      "topics": [
+        "Appropriations",
+        "Housing Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress",
+        "Department of Transportation"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610100,
+      "uuid": "7b5f3ea3-8431-40a8-9448-d34d5317253d",
+      "date": "2027-01-01T14:35:05-05:00",
+      "client": "GARFIELD COUNTY HOSPITAL DISTRICT",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Healthcare"
+      ],
+      "topics": [
+        "Appropriations",
+        "Medicare and Medicaid"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610099,
+      "uuid": "18f570af-4913-4bfc-b3d0-46bb69d5e12d",
+      "date": "2027-01-01T14:34:19-05:00",
+      "client": "OLYMPIC MEDICAL CENTER",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 15000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Healthcare",
+      "domains": [
+        "Healthcare",
+        "Government and Budget"
+      ],
+      "topics": [
+        "Medicare and Medicaid",
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610098,
+      "uuid": "42ecbf83-e334-49c8-9a71-90748025b74a",
+      "date": "2027-01-01T14:33:12-05:00",
+      "client": "SKYLINE HEALTH",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Healthcare"
+      ],
+      "topics": [
+        "Appropriations",
+        "Medicare and Medicaid"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610097,
+      "uuid": "4423f49c-8133-49c4-a3f3-568387e7c2ee",
+      "date": "2027-01-01T14:32:36-05:00",
+      "client": "CITY OF BURIEN, WA",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 15000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Industry and Business",
+        "Transportation"
+      ],
+      "topics": [
+        "Appropriations",
+        "Housing Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress",
+        "FAA",
+        "Department of Transportation"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610096,
+      "uuid": "d47deb46-94a8-4968-a2e7-d04422cc0a5b",
+      "date": "2027-01-01T14:32:03-05:00",
+      "client": "TRI STATE MEMORIAL HOSPITAL",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Healthcare"
+      ],
+      "topics": [
+        "Appropriations",
+        "Medicare and Medicaid"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610095,
+      "uuid": "02f18c07-9bae-4872-bc44-05fdbb8ca8a5",
+      "date": "2027-01-01T14:31:20-05:00",
+      "client": "CITY OF WOODINVILLE",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Transportation"
+      ],
+      "topics": [
+        "Appropriations",
+        "Housing Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress",
+        "Department of Transportation"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610094,
+      "uuid": "022a63a4-8b52-4a3e-a135-3aa409d88901",
+      "date": "2027-01-01T14:30:20-05:00",
+      "client": "JEFFERSON HEALTHCARE",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Healthcare",
+      "domains": [
+        "Healthcare",
+        "Government and Budget"
+      ],
+      "topics": [
+        "General: Health Issues",
+        "General: Budget Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610093,
+      "uuid": "4be0bd38-c866-4279-8fe0-499fe56118e2",
+      "date": "2027-01-01T14:29:46-05:00",
+      "client": "CITY OF MOUNT VERNON",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Transportation"
+      ],
+      "topics": [
+        "Appropriations",
+        "Housing Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress",
+        "Department of Transportation"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610092,
+      "uuid": "6b254095-cb11-4287-918c-c10e41a0fa5b",
+      "date": "2027-01-01T14:28:13-05:00",
+      "client": "SAMARITAN HEALTHCARE",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Healthcare",
+      "domains": [
+        "Healthcare",
+        "Government and Budget"
+      ],
+      "topics": [
+        "Medicare and Medicaid"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610091,
+      "uuid": "ececfe04-5018-4405-991a-4791342ad6fd",
+      "date": "2027-01-01T14:27:45-05:00",
+      "client": "CITY OF BREMERTON",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Transportation",
+        "Defense and Security"
+      ],
+      "topics": [
+        "Appropriations",
+        "Housing Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress",
+        "Department of Transportation"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610090,
+      "uuid": "37ad224d-b9db-4852-a5d5-bc7f90930bc4",
+      "date": "2027-01-01T14:27:13-05:00",
+      "client": "ISLAND HOSPITAL",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Healthcare",
+      "domains": [
+        "Healthcare",
+        "Government and Budget"
+      ],
+      "topics": [
+        "Medicare and Medicaid"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610089,
+      "uuid": "0082a72e-a3ce-4de5-8f7e-7520662efdfe",
+      "date": "2027-01-01T14:27:02-05:00",
+      "client": "ARTICHOKE JOE'S CASINO",
+      "registrant": "GALLANT GOVERNMENT & LAW GROUP, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Industry and Business",
+      "domains": [
+        "Industry and Business"
+      ],
+      "topics": [
+        "General: Gaming Gambling"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "H.R. 10623 (119th Congress) \u2014 To reaffirm the applicability of the Indian Reorganization Act to the Lytton Rancheria of California, and for other purposes.",
+        "S. 748 (119th Congress) \u2014 A bill to reaffirm the applicability of the Indian Reorganization Act to the Lytton Rancheria of California, and for other purposes."
+      ]
+    },
+    {
+      "id": 610088,
+      "uuid": "0c876ed8-3ecf-49ec-b31f-11185d97f477",
+      "date": "2027-01-01T14:26:39-05:00",
+      "client": "CITY OF LAKE FOREST PARK",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Transportation"
+      ],
+      "topics": [
+        "Appropriations",
+        "Housing Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress",
+        "Department of Transportation"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610087,
+      "uuid": "f27fadc7-f30f-499e-aa31-3e10ceaf890c",
+      "date": "2027-01-01T14:26:03-05:00",
+      "client": "ASTRIA HEALTH (FORMERLY KNOWN AS SUNNYSIDE COMMUNITY HOSPITAL)",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 20000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Healthcare",
+      "domains": [
+        "Healthcare",
+        "Government and Budget"
+      ],
+      "topics": [
+        "Medicare and Medicaid",
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress",
+        "CMS"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610086,
+      "uuid": "d24e8b38-72fe-4778-8954-b481f1fd737d",
+      "date": "2027-01-01T14:25:27-05:00",
+      "client": "CITY OF LAKEWOOD",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 20000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Transportation",
+        "Defense and Security"
+      ],
+      "topics": [
+        "Appropriations",
+        "Housing Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress",
+        "Department of Transportation"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610085,
+      "uuid": "a87b9c35-f5b0-4488-9023-b5426bd53d41",
+      "date": "2027-01-01T14:24:51-05:00",
+      "client": "CITY OF MOUNTLAKE TERRACE",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Transportation"
+      ],
+      "topics": [
+        "Appropriations",
+        "Housing Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress",
+        "Department of Transportation"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610084,
+      "uuid": "62a11721-0399-4a9e-bc17-ecf852214556",
+      "date": "2027-01-01T14:24:18-05:00",
+      "client": "CITY OF SHORELINE",
+      "registrant": "JOHNSTON GROUP, LLC",
+      "income": 20000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Transportation"
+      ],
+      "topics": [
+        "Appropriations",
+        "Housing Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "Congress",
+        "Department of Transportation"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610083,
+      "uuid": "f5b19cd2-450b-4cf2-8d11-c2469b45a8ed",
+      "date": "2027-01-01T14:02:37-05:00",
+      "client": "EDP RENEWABLES NORTH AMERICA LLC",
+      "registrant": "FLYWHEEL GOVERNMENT SOLUTIONS",
+      "income": 45000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Energy and Environment",
+      "domains": [
+        "Energy and Environment"
+      ],
+      "topics": [
+        "General: Energy Nuclear"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610082,
+      "uuid": "177e888d-7aa5-49fb-b8c9-19117bc21ff0",
+      "date": "2027-01-01T14:00:59-05:00",
+      "client": "BREAKTHROUGH ENERGY VENTURES, LLC (PREV. REPORTED AS BREAKTHROUGH ENERGY, LLC)",
+      "registrant": "FLYWHEEL GOVERNMENT SOLUTIONS",
+      "income": 45000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Energy and Environment",
+      "domains": [
+        "Energy and Environment"
+      ],
+      "topics": [
+        "Renewable Energy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610081,
+      "uuid": "d0c86625-7f32-450d-9251-6383850a6244",
+      "date": "2027-01-01T13:57:26-05:00",
+      "client": "JOHNSON CONTROLS, INC",
+      "registrant": "FLYWHEEL GOVERNMENT SOLUTIONS",
+      "income": 0.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": null,
+      "domains": [],
+      "topics": [],
+      "entities": [],
+      "legislation": []
+    },
+    {
+      "id": 610080,
+      "uuid": "9b731730-c537-4c4c-b21c-9d6916c84558",
+      "date": "2027-01-01T13:46:48-05:00",
+      "client": "MIDWEST DRY BEAN COALITION",
+      "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+      "income": 40000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Agriculture and Food",
+      "domains": [
+        "Agriculture and Food",
+        "Government and Budget"
+      ],
+      "topics": [
+        "Farm Policy",
+        "Appropriations"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "USDA"
+      ],
+      "legislation": [
+        "One Big Beautiful Bill Act",
+        "H.R. 1207 (119th Congress) \u2014 To transfer the functions, duties, responsibilities, assets, liabilities, orders, determinations, rules, regulations, permits, grants, loans, contracts\u2026",
+        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
+        "PEACE Act",
+        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
+        "H.R. 10545 (119th Congress) \u2014 Freedom from Intimidation in Elections Act",
+        "H.R. 8646 (119th Congress) \u2014 Agriculture, Rural Development, Food and Drug Administration, and Related Agency Appropriations Act, 2027",
+        "American Relief Act"
+      ]
+    },
+    {
+      "id": 610079,
+      "uuid": "1db3bace-3f2f-4ee3-afec-e9d7b3adb0f4",
+      "date": "2027-01-01T13:34:15-05:00",
+      "client": "SEDRON TECHNOLOGIES",
+      "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Agriculture and Food",
+      "domains": [
+        "Agriculture and Food"
+      ],
+      "topics": [
+        "General: Agriculture"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "USDA"
+      ],
+      "legislation": []
+    },
+    {
+      "id": 610078,
+      "uuid": "3596ecc0-4edd-4c8c-9015-0c8a8b0eb758",
+      "date": "2027-01-01T13:26:50-05:00",
+      "client": "AGRILOGIC CONSULTING, LLC",
+      "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Agriculture and Food",
+      "domains": [
+        "Agriculture and Food"
+      ],
+      "topics": [
+        "Farm Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "legislation": [
+        "One Big Beautiful Bill Act",
+        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
+        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026"
+      ]
+    },
+    {
+      "id": 610077,
+      "uuid": "1b71c919-b51e-4b52-9590-193e81cbc097",
+      "date": "2027-01-01T13:23:08-05:00",
+      "client": "SOUTH CAROLINA PEACH COUNCIL",
+      "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Agriculture and Food",
+        "Labor and Immigration"
+      ],
+      "topics": [
+        "Farm Policy",
+        "Immigration and Visas"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "USDA"
+      ],
+      "legislation": [
+        "H.R. 10545 (119th Congress) \u2014 Freedom from Intimidation in Elections Act",
+        "American Relief Act",
+        "One Big Beautiful Bill Act",
+        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
+        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
+        "H.R. 1891 (119th Congress) \u2014 Moving H\u20132A to United States Department of Agriculture Act of 2025",
+        "H.R. 9535 (119th Congress) \u2014 Securing Agriculture's Workforce Act of 2026",
+        "USDA Act"
+      ]
+    },
+    {
+      "id": 610076,
+      "uuid": "b049b317-7148-438f-94b7-66470c7c9a2c",
+      "date": "2027-01-01T13:10:29-05:00",
+      "client": "WESTERN PEANUT GROWERS ASSOCIATION",
+      "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+      "income": 10000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Agriculture and Food"
+      ],
+      "topics": [
+        "Farm Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "USDA"
+      ],
+      "legislation": [
+        "H.R. 10545 (119th Congress) \u2014 Freedom from Intimidation in Elections Act",
+        "American Relief Act",
+        "One Big Beautiful Bill Act",
+        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
+        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026"
+      ]
+    },
+    {
+      "id": 610075,
+      "uuid": "94c20147-478d-49d3-9ade-f034db31ff8a",
+      "date": "2027-01-01T12:59:53-05:00",
+      "client": "SELECT MILK PRODUCERS, INC./CONTINENTAL DAIRY PRODUCTS, INC.",
+      "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+      "income": 40000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Agriculture and Food",
+        "Labor and Immigration"
+      ],
+      "topics": [
+        "Farm Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "USDA"
+      ],
+      "legislation": [
+        "H.R. 10545 (119th Congress) \u2014 Freedom from Intimidation in Elections Act",
+        "American Relief Act",
+        "One Big Beautiful Bill Act",
+        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
+        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
+        "H.R. 9535 (119th Congress) \u2014 Securing Agriculture's Workforce Act of 2026"
+      ]
+    },
+    {
+      "id": 610074,
+      "uuid": "4cb9fe81-6165-4cf2-8226-2ac28ca49de9",
+      "date": "2027-01-01T12:56:18-05:00",
+      "client": "NATIONAL SORGHUM PRODUCERS",
+      "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+      "income": 40000.0,
+      "year": 2026,
+      "quarter": 4,
+      "domain": "Government and Budget",
+      "domains": [
+        "Government and Budget",
+        "Agriculture and Food",
+        "Energy and Environment"
+      ],
+      "topics": [
+        "Farm Policy"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives",
+        "USDA"
+      ],
+      "legislation": [
+        "H.R. 10545 (119th Congress) \u2014 Freedom from Intimidation in Elections Act",
+        "American Relief Act",
+        "One Big Beautiful Bill Act",
+        "H.R. 1207 (119th Congress) \u2014 To transfer the functions, duties, responsibilities, assets, liabilities, orders, determinations, rules, regulations, permits, grants, loans, contracts\u2026",
+        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
+        "PEACE Act",
+        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
+        "H.R. 1346 (119th Congress) \u2014 Nationwide Consumer and Fuel Retailer Choice Act of 2025",
+        "S. 593 (119th Congress) \u2014 Nationwide Consumer and Fuel Retailer Choice Act of 2025"
+      ]
+    },
     {
       "id": 610073,
       "uuid": "988b9076-9748-463d-af48-93619380fde4",
@@ -5969,1568 +7331,6 @@
       "income": 0.0,
       "year": 2026,
       "quarter": 1,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 605236,
-      "uuid": "ebdb7dc8-9717-4413-b51c-ca3e573cc64f",
-      "date": "2026-12-20T15:06:39-05:00",
-      "client": "HSBC LATIN AMERICA HOLDINGS (UK) LIMITED",
-      "registrant": "VISION AMERICAS LLC",
-      "income": 35000.0,
-      "year": 2026,
-      "quarter": 1,
-      "domain": "Trade",
-      "domains": [
-        "Trade",
-        "Government and Budget"
-      ],
-      "topics": [
-        "General: Foreign Relations",
-        "General: Government Issues"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Congress"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 605232,
-      "uuid": "8126f861-d9ec-41db-9d78-38da6d5e0eed",
-      "date": "2026-12-20T06:11:52-05:00",
-      "client": "WELLHEAD ELECTRIC COMPANY",
-      "registrant": "THINK POLICY CONSULTING, LLC",
-      "income": 15000.0,
-      "year": 2026,
-      "quarter": 1,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment"
-      ],
-      "topics": [
-        "Renewable Energy"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 605231,
-      "uuid": "f6cd5c13-1c00-40f6-9f53-078ceb342600",
-      "date": "2026-12-19T15:11:15-05:00",
-      "client": "PARATEK PHARMACEUTICALS",
-      "registrant": "PARATEK PHARMACEUTICALS",
-      "income": 20000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Government and Budget",
-      "domains": [
-        "Government and Budget"
-      ],
-      "topics": [
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "OMB",
-        "Department of Defense",
-        "HHS",
-        "Department of Veterans Affairs"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 605230,
-      "uuid": "bea544a6-f38d-497f-b119-aa5ab223d578",
-      "date": "2026-12-19T13:19:48-05:00",
-      "client": "BRAVO ORDNANCE",
-      "registrant": "FRONTERA GROUP",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "Defense Appropriations National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605229,
-      "uuid": "42edbd5e-ec7b-4082-8325-a7658fbef820",
-      "date": "2026-12-19T13:16:30-05:00",
-      "client": "ARMAMENTS RESEARCH COMPANY",
-      "registrant": "FRONTERA GROUP",
-      "income": 18000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605228,
-      "uuid": "2563db81-2c07-495f-b677-ab8f8070cfc5",
-      "date": "2026-12-19T13:12:12-05:00",
-      "client": "EOTECH",
-      "registrant": "FRONTERA GROUP",
-      "income": 45000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605227,
-      "uuid": "3583ba81-d476-4c12-84f6-e4823e391fd5",
-      "date": "2026-12-19T13:11:18-05:00",
-      "client": "ULYSSES ECOSYSTEMS ENGINEERING",
-      "registrant": "FRONTERA GROUP",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605226,
-      "uuid": "ebbf088a-0c7f-45e6-b561-20333a941ec4",
-      "date": "2026-12-19T13:10:31-05:00",
-      "client": "GL\u012aD TECHNOLOGIES",
-      "registrant": "FRONTERA GROUP",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605225,
-      "uuid": "968e3068-916d-43ef-9664-1da79a003b83",
-      "date": "2026-12-19T13:09:32-05:00",
-      "client": "TERRANOVA INC",
-      "registrant": "FRONTERA GROUP",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 605224,
-      "uuid": "cac563dd-1dac-40d7-8da3-cbca4a946d00",
-      "date": "2026-12-19T13:08:10-05:00",
-      "client": "HERTHA METALS",
-      "registrant": "FRONTERA GROUP",
-      "income": 22500.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security",
-        "Industry and Business"
-      ],
-      "topics": [
-        "General: Defense",
-        "General: Manufacturing"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 605223,
-      "uuid": "b638a1c7-358c-4b30-b2e2-f9657f309108",
-      "date": "2026-12-19T13:06:58-05:00",
-      "client": "WINGXPAND",
-      "registrant": "FRONTERA GROUP",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 1,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 605222,
-      "uuid": "2556e3e6-5eae-4851-b5b2-25ac388dc925",
-      "date": "2026-12-19T13:05:43-05:00",
-      "client": "OBSIDIA SEMICONDUCTORS",
-      "registrant": "FRONTERA GROUP",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605221,
-      "uuid": "8bc3a63c-40f9-42e8-b0a1-dae87fc0ca07",
-      "date": "2026-12-19T13:04:57-05:00",
-      "client": "SAALEX CORPORATION",
-      "registrant": "FRONTERA GROUP",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605220,
-      "uuid": "0d548580-4f5a-4714-b75c-3098f8363c4f",
-      "date": "2026-12-19T13:03:46-05:00",
-      "client": "SAALEX CORPORATION",
-      "registrant": "FRONTERA GROUP",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605219,
-      "uuid": "dddcc464-a7ea-4a1e-936a-03dd7d9ac501",
-      "date": "2026-12-19T13:02:34-05:00",
-      "client": "OBSIDIA SEMICONDUCTORS",
-      "registrant": "FRONTERA GROUP",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605218,
-      "uuid": "3b1831fe-9895-4fa7-b7a7-9bc507667c3c",
-      "date": "2026-12-19T13:00:30-05:00",
-      "client": "WINGXPAND",
-      "registrant": "FRONTERA GROUP",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 605217,
-      "uuid": "439aaf39-f15c-44b9-ab6e-e40269380c9a",
-      "date": "2026-12-19T12:58:47-05:00",
-      "client": "HERTHA METALS",
-      "registrant": "FRONTERA GROUP",
-      "income": 22500.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security",
-        "Industry and Business"
-      ],
-      "topics": [
-        "General: Defense",
-        "General: Manufacturing"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 605216,
-      "uuid": "0e43e9d8-aae0-4ac0-8f80-980e1034103d",
-      "date": "2026-12-19T12:57:09-05:00",
-      "client": "POSEIDON AEROSPACE",
-      "registrant": "FRONTERA GROUP",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 605215,
-      "uuid": "f49342db-785e-4fa2-8de3-c69ec52a2f21",
-      "date": "2026-12-19T12:54:19-05:00",
-      "client": "TERRANOVA INC",
-      "registrant": "FRONTERA GROUP",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 605214,
-      "uuid": "9fe6d6bb-625d-456e-a88e-8920bea2d5cf",
-      "date": "2026-12-19T12:53:21-05:00",
-      "client": "GL\u012aD TECHNOLOGIES",
-      "registrant": "FRONTERA GROUP",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605213,
-      "uuid": "f8b3a55b-6176-430d-9e8c-f8f1af206304",
-      "date": "2026-12-19T12:52:19-05:00",
-      "client": "MAVRIK",
-      "registrant": "FRONTERA GROUP",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Industry and Business",
-      "domains": [
-        "Industry and Business"
-      ],
-      "topics": [
-        "Defense Authorization"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605212,
-      "uuid": "1b82c044-b34d-4897-b23a-3e1392d1af84",
-      "date": "2026-12-19T12:50:17-05:00",
-      "client": "ULYSSES ECOSYSTEMS ENGINEERING",
-      "registrant": "FRONTERA GROUP",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605211,
-      "uuid": "4aaae258-938d-4f67-a512-716b175cbff6",
-      "date": "2026-12-19T12:49:35-05:00",
-      "client": "ACTIONSTREAMER",
-      "registrant": "FRONTERA GROUP",
-      "income": 18000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 605210,
-      "uuid": "b86a9568-4a22-452d-8748-0cd8caa2245e",
-      "date": "2026-12-19T12:46:58-05:00",
-      "client": "VIXIV",
-      "registrant": "FRONTERA GROUP",
-      "income": 15000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605209,
-      "uuid": "21015e80-7bf6-4e1c-a30e-8bf5794dbb2b",
-      "date": "2026-12-19T12:46:13-05:00",
-      "client": "BRAVO ORDNANCE",
-      "registrant": "FRONTERA GROUP",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "Defense Appropriations National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605208,
-      "uuid": "cc4c5e14-ba71-4184-b43d-1a1a38960b09",
-      "date": "2026-12-19T12:45:14-05:00",
-      "client": "ARMAMENTS RESEARCH COMPANY",
-      "registrant": "FRONTERA GROUP",
-      "income": 18000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 605207,
-      "uuid": "579cfc4a-36c1-493f-8516-ca575ebf63ee",
-      "date": "2026-12-19T12:44:22-05:00",
-      "client": "EOTECH",
-      "registrant": "FRONTERA GROUP",
-      "income": 45000.0,
-      "year": 2026,
-      "quarter": 3,
-      "domain": "Defense and Security",
-      "domains": [
-        "Defense and Security"
-      ],
-      "topics": [
-        "Defense Authorization"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 600563,
-      "uuid": "a630e2a9-9c6f-4786-994a-b0e4bb4bb845",
-      "date": "2026-12-19T08:29:59-05:00",
-      "client": "ASSETGUARD",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 600562,
-      "uuid": "ce45aa60-14e7-4cb0-bc67-22a8024f90da",
-      "date": "2026-12-19T08:28:18-05:00",
-      "client": "SENTINEL FERTIGATION",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 10000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Agriculture and Food",
-        "Government and Budget"
-      ],
-      "topics": [
-        "Appropriations",
-        "Clean Water",
-        "Public Lands and Water Management"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "EPA",
-        "Department of the Interior",
-        "USDA"
-      ],
-      "legislation": [
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "Sam Graves Water Resources Development Act of 2026",
-        "National Environment Policy Act",
-        "National Environmental Policy Act",
-        "Clean Water Act",
-        "Safe Drinking Water Act",
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act"
-      ]
-    },
-    {
-      "id": 600561,
-      "uuid": "605ea74c-90ec-4319-8dd7-6bdaa6ec083b",
-      "date": "2026-12-19T08:08:14-05:00",
-      "client": "LOWER LOUP NATURAL RESOURCES DISTRICT",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 20000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Agriculture and Food",
-        "Government and Budget"
-      ],
-      "topics": [
-        "Appropriations",
-        "Clean Water",
-        "Public Lands and Water Management"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "EPA",
-        "Department of the Interior"
-      ],
-      "legislation": [
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "Sam Graves Water Resources Development Act of 2026",
-        "National Environment Policy Act",
-        "National Environmental Policy Act",
-        "Clean Water Act",
-        "Safe Drinking Water Act",
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act"
-      ]
-    },
-    {
-      "id": 600560,
-      "uuid": "67881cbf-ee91-4ce7-afe9-373038697444",
-      "date": "2026-12-19T08:03:29-05:00",
-      "client": "KANSAS AQUEDUCT COALITION, INC.",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 10000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Transportation",
-      "domains": [
-        "Transportation",
-        "Government and Budget",
-        "Agriculture and Food"
-      ],
-      "topics": [
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Army Corps of Engineers",
-        "Congress",
-        "Department of the Interior"
-      ],
-      "legislation": [
-        "Sam Graves Water Resources Development Act of 2026",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act"
-      ]
-    },
-    {
-      "id": 600559,
-      "uuid": "699b1524-2482-405c-a9b5-260ba26bddcb",
-      "date": "2026-12-19T07:58:14-05:00",
-      "client": "GERING-FORT LARAMIE IRRIGATION DISTRICT",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 20000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Government and Budget",
-        "Transportation"
-      ],
-      "topics": [
-        "Appropriations",
-        "Public Lands and Water Management",
-        "Clean Water"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Department of the Interior",
-        "EPA"
-      ],
-      "legislation": [
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act",
-        "Sam Graves Water Resources Development Act of 2026",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "National Environment Policy Act",
-        "National Environmental Policy Act",
-        "Clean Water Act",
-        "Safe Drinking Water Act"
-      ]
-    },
-    {
-      "id": 600558,
-      "uuid": "0535fac8-a39c-4f58-983c-7afe18e4712d",
-      "date": "2026-12-19T07:51:34-05:00",
-      "client": "GOSHEN IRRIGATION DISTRICT",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 20000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Government and Budget",
-        "Transportation"
-      ],
-      "topics": [
-        "Appropriations",
-        "Public Lands and Water Management",
-        "Clean Water"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Department of the Interior",
-        "EPA"
-      ],
-      "legislation": [
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act",
-        "Sam Graves Water Resources Development Act of 2026",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "National Environment Policy Act",
-        "National Environmental Policy Act",
-        "Clean Water Act",
-        "Safe Drinking Water Act"
-      ]
-    },
-    {
-      "id": 600557,
-      "uuid": "71082c83-9826-446e-82d2-59cbd6ad4f36",
-      "date": "2026-12-19T07:46:51-05:00",
-      "client": "WATER PROFESSIONALS INTERNATIONAL",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Government and Budget",
-        "Agriculture and Food"
-      ],
-      "topics": [
-        "Clean Water",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "EPA",
-        "Department of the Interior"
-      ],
-      "legislation": [
-        "Clean Water Act",
-        "Safe Drinking Water Act",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "Sam Graves Water Resources Development Act of 2026",
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act"
-      ]
-    },
-    {
-      "id": 600556,
-      "uuid": "959a61a6-fd5c-44ea-9208-afca540d330c",
-      "date": "2026-12-19T07:41:52-05:00",
-      "client": "MIDDLE RIO GRANDE CONSERVANCY DISTRICT",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Agriculture and Food",
-        "Government and Budget"
-      ],
-      "topics": [
-        "Appropriations",
-        "Clean Water",
-        "Public Lands and Water Management"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "EPA",
-        "Department of the Interior"
-      ],
-      "legislation": [
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "Clean Water Act",
-        "Safe Drinking Water Act",
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act",
-        "Sam Graves Water Resources Development Act of 2026",
-        "National Environment Policy Act",
-        "National Environmental Policy Act"
-      ]
-    },
-    {
-      "id": 600555,
-      "uuid": "0bae2e44-0ebc-4d6f-bb05-0e0f82f3f960",
-      "date": "2026-12-19T07:37:03-05:00",
-      "client": "TWIN LOUPS RECLAMATION DISTRICT",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Agriculture and Food",
-        "Government and Budget"
-      ],
-      "topics": [
-        "Public Lands and Water Management",
-        "Appropriations",
-        "Clean Water"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Department of the Interior",
-        "EPA"
-      ],
-      "legislation": [
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "Clean Water Act",
-        "Safe Drinking Water Act",
-        "Sam Graves Water Resources Development Act of 2026",
-        "National Environment Policy Act",
-        "National Environmental Policy Act"
-      ]
-    },
-    {
-      "id": 600554,
-      "uuid": "6afa6c7b-8f74-4c36-80bc-e0a9b52b7c3d",
-      "date": "2026-12-19T07:27:59-05:00",
-      "client": "CITY OF NEWPORT",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 20000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Government and Budget",
-      "domains": [
-        "Government and Budget",
-        "Energy and Environment",
-        "Transportation"
-      ],
-      "topics": [
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Department of the Interior",
-        "USDA",
-        "EPA"
-      ],
-      "legislation": [
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act",
-        "Sam Graves Water Resources Development Act of 2026"
-      ]
-    },
-    {
-      "id": 600553,
-      "uuid": "d5965452-7500-4d3d-a2c2-a2a750cfb484",
-      "date": "2026-12-19T07:21:03-05:00",
-      "client": "HOBAS PIPE, USA, INC.",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 20000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Government and Budget",
-        "Transportation"
-      ],
-      "topics": [
-        "Appropriations",
-        "Clean Water"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Department of the Interior",
-        "EPA"
-      ],
-      "legislation": [
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act",
-        "Sam Graves Water Resources Development Act of 2026",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "Clean Water Act",
-        "Safe Drinking Water Act"
-      ]
-    },
-    {
-      "id": 600552,
-      "uuid": "bcf35d29-b973-46f5-8dd8-cc1ac0f5a654",
-      "date": "2026-12-19T07:15:08-05:00",
-      "client": "FREEPORT-MCMORAN INC.",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 40000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Government and Budget",
-        "Transportation"
-      ],
-      "topics": [
-        "Public Lands and Water Management",
-        "Appropriations",
-        "Clean Water"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Department of the Interior",
-        "EPA"
-      ],
-      "legislation": [
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act",
-        "Sam Graves Water Resources Development Act of 2026",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "Clean Water Act",
-        "Safe Drinking Water Act"
-      ]
-    },
-    {
-      "id": 600550,
-      "uuid": "3ddaf25b-f608-45db-9a94-6452eb444d4b",
-      "date": "2026-12-19T06:59:27-05:00",
-      "client": "KENNEWICK IRRIGATION DISTRICT",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Government and Budget",
-        "Transportation"
-      ],
-      "topics": [
-        "Public Lands and Water Management",
-        "Clean Water",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Department of the Interior",
-        "EPA"
-      ],
-      "legislation": [
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act",
-        "Clean Water Act",
-        "Safe Drinking Water Act",
-        "Sam Graves Water Resources Development Act of 2026",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026"
-      ]
-    },
-    {
-      "id": 600549,
-      "uuid": "bc08d0bb-683b-4588-8116-d6c28bd3b9a2",
-      "date": "2026-12-19T06:50:11-05:00",
-      "client": "NATIONAL WATER RESOURCES ASSOCIATION",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Agriculture and Food",
-        "Government and Budget"
-      ],
-      "topics": [
-        "Appropriations",
-        "Public Lands and Water Management",
-        "Infrastructure and Broadband",
-        "Clean Water",
-        "Farm Policy",
-        "Defense Authorization"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Congress",
-        "Department of the Interior",
-        "USDA",
-        "EPA",
-        "Army Corps of Engineers",
-        "OMB"
-      ],
-      "legislation": [
-        "Navigators Act",
-        "H.R. 471 (119th Congress) \u2014 Fix Our Forests Act",
-        "S. 1462 (119th Congress) \u2014 Fix Our Forests Act",
-        "National Environmental Policy Act",
-        "Endangered Species Act",
-        "National Historic Preservation Act",
-        "Clean Water Act",
-        "Safe Drinking Water Act",
-        "Water Resources Development Act of 2026",
-        "National Defense Authorization Act"
-      ]
-    },
-    {
-      "id": 600548,
-      "uuid": "697b71f0-edf9-4dd3-92d4-78abb174a97c",
-      "date": "2026-12-19T06:40:54-05:00",
-      "client": "NORTHWEST PIPE COMPANY",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 20000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Trade",
-      "domains": [
-        "Trade"
-      ],
-      "topics": [
-        "General: Trade"
-      ],
-      "entities": [
-        "Senate"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 600547,
-      "uuid": "b809c64b-1ad7-41e2-8505-aed948d9bc4b",
-      "date": "2026-12-19T06:38:07-05:00",
-      "client": "RUBICON WATER",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 10000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 600546,
-      "uuid": "73e985f5-ad4a-4abd-9584-6c176b1381c4",
-      "date": "2026-12-19T06:33:02-05:00",
-      "client": "DIAMOND PLASTIC CORPORATION",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 20000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Government and Budget",
-        "Transportation"
-      ],
-      "topics": [
-        "Appropriations",
-        "Public Lands and Water Management",
-        "Clean Water"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Department of the Interior",
-        "EPA"
-      ],
-      "legislation": [
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act",
-        "Sam Graves Water Resources Development Act of 2026",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "Clean Water Act",
-        "Safe Drinking Water Act",
-        "National Environment Policy Act",
-        "National Environmental Policy Act"
-      ]
-    },
-    {
-      "id": 600545,
-      "uuid": "93a8f5b2-f4f2-4f30-90cd-c9161c733ee2",
-      "date": "2026-12-19T06:27:48-05:00",
-      "client": "DESERT WATER AGENCY",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 30000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Industry and Business",
-        "Finance and Tax"
-      ],
-      "topics": [
-        "Public Lands and Water Management",
-        "Appropriations",
-        "Clean Water"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Department of the Interior",
-        "EPA"
-      ],
-      "legislation": [
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act",
-        "H.R. 4647 (119th Congress) \u2014 Captain Paul W. Bud Bucha VA Medical Center Act of 2025",
-        "H.R. 1871 (119th Congress) \u2014 Water Conservation Rebate Tax Parity Act",
-        "Clean Water Act",
-        "Safe Drinking Water Act",
-        "Sam Graves Water Resources Development Act of 2026",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026"
-      ]
-    },
-    {
-      "id": 600544,
-      "uuid": "12d6b438-2dbf-4f04-a837-9e342243c708",
-      "date": "2026-12-19T06:20:09-05:00",
-      "client": "ELEPHANT BUTTE IRRIGATION DISTRICT",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 20000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Transportation",
-        "Agriculture and Food"
-      ],
-      "topics": [
-        "Clean Water",
-        "Public Lands and Water Management",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "EPA",
-        "Department of the Interior"
-      ],
-      "legislation": [
-        "Clean Water Act",
-        "Safe Drinking Waer Act",
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act",
-        "Sam Graves Water Resources Development Act of 2026",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "National Environment Policy Act",
-        "National Environmental Policy Act"
-      ]
-    },
-    {
-      "id": 600543,
-      "uuid": "d0485890-715c-4608-a28a-55492345d8f5",
-      "date": "2026-12-19T06:15:24-05:00",
-      "client": "REPUBLICAN RIVER BASIN COALITION",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 10000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Transportation",
-        "Government and Budget"
-      ],
-      "topics": [
-        "Public Lands and Water Management",
-        "Appropriations",
-        "Clean Water"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Department of the Interior",
-        "EPA"
-      ],
-      "legislation": [
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act",
-        "Sam Graves Water Resources Development Act of 2026",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "Clean Water Act",
-        "Safe Drinking Waer Act",
-        "National Environment Policy Act",
-        "National Environmental Policy Act"
-      ]
-    },
-    {
-      "id": 600542,
-      "uuid": "cd1def3c-91c0-4862-b206-f3731e342702",
-      "date": "2026-12-19T06:09:36-05:00",
-      "client": "COLUMBIA BASIN PROJECT (FKA) WASHINGTON STATE WATER RESOURCES ASSOCIATION",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 20000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Transportation",
-        "Agriculture and Food"
-      ],
-      "topics": [
-        "Clean Water",
-        "Public Lands and Water Management",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "Department of the Interior",
-        "EPA",
-        "USDA"
-      ],
-      "legislation": [
-        "Clean Water Act",
-        "Safe Drinking Waer Act",
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Recreation Act",
-        "Endangered Species Act",
-        "Build America, Buy America Act",
-        "Sam Graves Water Resources Development Act of 2026",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "National Environment Policy Act",
-        "National Environmental Policy Act"
-      ]
-    },
-    {
-      "id": 600541,
-      "uuid": "cc7ceb76-9593-4dcf-aa80-c7c70b468c73",
-      "date": "2026-12-19T06:04:07-05:00",
-      "client": "CENTRAL PLATTE NATURAL RESOURCES DISTRICT",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 10000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Transportation",
-        "Government and Budget"
-      ],
-      "topics": [
-        "Clean Water",
-        "Public Lands and Water Management",
-        "Appropriations"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "EPA",
-        "Department of the Interior"
-      ],
-      "legislation": [
-        "Clean Water Act",
-        "Safe Drinking Water Act",
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Sam Graves Water Resources Development Act of 2026",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "National Environment Policy Act",
-        "National Environmental Policy Act"
-      ]
-    },
-    {
-      "id": 600540,
-      "uuid": "d51f17bc-41dd-4ba9-86c4-887a1845a609",
-      "date": "2026-12-19T05:55:31-05:00",
-      "client": "LOUP BASIN IRRIGATION DISTRICT",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 10000.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Transportation",
-        "Government and Budget"
-      ],
-      "topics": [
-        "Clean Water",
-        "Appropriations",
-        "Public Lands and Water Management"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "EPA",
-        "Department of the Interior"
-      ],
-      "legislation": [
-        "Clean Water Act",
-        "Safe Drinking Water Act",
-        "Sam Graves Water Resources Development Act of 2026",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act",
-        "National Environment Policy Act",
-        "National Environmental Policy Act"
-      ]
-    },
-    {
-      "id": 600539,
-      "uuid": "e8d570b7-789b-480e-9206-a697207aa41f",
-      "date": "2026-12-18T19:20:05-05:00",
-      "client": "ISTATION",
-      "registrant": "THE MONDELLO GROUP LLC",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 2,
-      "domain": "Education and Social Policy",
-      "domains": [
-        "Education and Social Policy"
-      ],
-      "topics": [
-        "General: Education"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": []
-    },
-    {
-      "id": 600538,
-      "uuid": "45fa66d0-b667-4129-9247-bad80a345d83",
-      "date": "2026-12-18T18:59:53-05:00",
-      "client": "EVIO (FKA EOS AIRCRAFT)",
-      "registrant": "EVIO (FKA EOS AIRCRAFT)",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 600537,
-      "uuid": "7533edc3-f764-4f4b-b0b2-e191043d3da3",
-      "date": "2026-12-18T16:30:11-05:00",
-      "client": "DIAMOND PLASTIC CORPORATION",
-      "registrant": "WATER STRATEGIES, LLC",
-      "income": 20000.0,
-      "year": 2026,
-      "quarter": 1,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Government and Budget",
-        "Transportation"
-      ],
-      "topics": [
-        "Appropriations",
-        "Public Lands and Water Management",
-        "Clean Water"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives",
-        "EPA",
-        "Department of the Interior",
-        "Army Corps of Engineers"
-      ],
-      "legislation": [
-        "S. 5653 (119th Congress) \u2014 A bill to prescribe permitting reform, and for other purposes.",
-        "Endangered Species Act",
-        "Sam Graves Water Resources Development Act of 2026",
-        "H.R. 11270 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "H.R. 7567 (119th Congress) \u2014 Farm, Food, and National Security Act of 2026",
-        "Clean Water Act",
-        "National Environment Policy Act",
-        "National Environmental Policy Act"
-      ]
-    },
-    {
-      "id": 600536,
-      "uuid": "68cf4233-5526-46e4-a380-e3dda47c5dd2",
-      "date": "2026-12-18T16:16:20-05:00",
-      "client": "BERKSHIRE HATHAWAY ENERGY",
-      "registrant": "BERKSHIRE HATHAWAY ENERGY",
-      "income": 260000.0,
-      "year": 2026,
-      "quarter": 2,
-      "domain": "Energy and Environment",
-      "domains": [
-        "Energy and Environment",
-        "Trade",
-        "Finance and Tax"
-      ],
-      "topics": [
-        "Clean Water",
-        "Appropriations",
-        "Tariffs and Trade Enforcement"
-      ],
-      "entities": [
-        "Senate",
-        "House of Representatives"
-      ],
-      "legislation": [
-        "National Environmental Policy Act",
-        "Expediting Economic Development Act",
-        "Clean Water Act",
-        "National Historic Preservation Act",
-        "Water Resources Development Act",
-        "One Big Beautiful Bill Act",
-        "H.R. 4776 (119th Congress) \u2014 SPEED Act",
-        "H.R. 3898 (119th Congress) \u2014 PERMIT Act",
-        "H.R. 3616 (119th Congress) \u2014 Reliable Power Act",
-        "H.R. 1047 (119th Congress) \u2014 GRID Power Act",
-        "H.R. 3632 (119th Congress) \u2014 Power Plant Reliability Act of 2025",
-        "H.R. 3638 (119th Congress) \u2014 Electric Supply Chain Act"
-      ]
-    },
-    {
-      "id": 600534,
-      "uuid": "7e6b8f03-ed86-4040-ae59-67ed55a3432a",
-      "date": "2026-12-18T15:46:45-05:00",
-      "client": "LYTEN, INC.",
-      "registrant": "JHS CONSULTING, INC",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 4,
-      "domain": null,
-      "domains": [],
-      "topics": [],
-      "entities": [],
-      "legislation": []
-    },
-    {
-      "id": 600533,
-      "uuid": "f040de95-9294-4acd-8d69-9371185489fd",
-      "date": "2026-12-18T15:38:25-05:00",
-      "client": "COUNCIL ON STATE TAXATION",
-      "registrant": "COUNCIL ON STATE TAXATION",
-      "income": 0.0,
-      "year": 2026,
-      "quarter": 4,
       "domain": null,
       "domains": [],
       "topics": [],
